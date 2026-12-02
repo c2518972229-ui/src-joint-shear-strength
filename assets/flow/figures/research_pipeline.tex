@@ -1,0 +1,49 @@
+\begin{tikzpicture}
+\node[wide,minimum height=8.5mm] (registry) {
+  \textbf{296 test records from 60 publications}\\
+  SRC beams (141), steel beams (103) and RC beams (52)
+};
+\node[half,anchor=north west,minimum height=13.8mm] (fit) at ($(registry.south west)+(0,-3mm)$) {
+  \textbf{109 study-reported joint shear values}\\
+  Model fitting and held-out prediction\\
+  21 study groups, four folds
+};
+\node[half,anchor=north east,minimum height=13.8mm] (other) at ($(registry.south east)+(0,-3mm)$) {
+  \textbf{187 records outside the point-value fit}\\
+  35 bounds, intervals or special limits\\
+  134 other responses and 18 pending records
+};
+\foreach \group in {fit,other}{\draw[flow] (registry.south -| \group.north)--(\group.north);}
+\coordinate (middle) at ($(fit.south)!0.5!(other.south)$);
+\node[third,minimum height=9mm,below=4.4mm of middle] (us) {
+  \textbf{US components}\\Concrete and structural steel
+};
+\node[third,minimum height=9mm,left=3.5mm of us] (cn) {
+  \textbf{CN components}\\Concrete, steel and hoops
+};
+\node[third,minimum height=9mm,right=3.5mm of us] (direct) {
+  \textbf{Direct prediction}\\Log-ridge on tests and FE
+};
+\coordinate (split) at ($(fit.south)+(0,-2.15mm)$);
+\draw[bus] (fit.south)--(split);
+\draw[bus] (cn.north |- split)--(direct.north |- split);
+\foreach \route in {cn,us,direct}{\draw[flow] (\route.north |- split)--(\route.north);}
+\node[wide,minimum height=7mm,below=2.8mm of us] (residual) {
+  \textbf{Fit log residuals on tests and 180 OpenSees cases}\quad Tune on inner study folds
+};
+\foreach \route in {cn,us,direct}{\draw[flow] (\route.south)--(\route.south |- residual.north);}
+\coordinate (outtop) at ($(residual.south)+(0,-3mm)$);
+\node[third,anchor=north,minimum height=13mm] (numerical) at (outtop) {
+  \textbf{OpenSees validation}\\78 held-out designs\\3 beam types, 2 positions
+};
+\node[third,anchor=north,minimum height=13mm] (measured) at (cn.center |- outtop) {
+  \textbf{Experimental shear}\\Reported shear values\\and column-face peaks
+};
+\node[third,anchor=north,minimum height=13mm] (scale) at (direct.center |- outtop) {
+  \textbf{Engineering scale}\\36 Abaqus configurations\\1,000 and 1,200 mm columns
+};
+\foreach \group in {measured,numerical,scale}{\draw[flow] (residual.south -| \group.north)--(\group.north);}
+\node[flownote,anchor=north west] at ($(measured.west |- numerical.south)+(0,-2.4mm)$) {
+  \textbf{Column-face lower bounds (19)}\enspace 3 point tests, 11 lower-bound records, 5 other responses.
+};
+\end{tikzpicture}

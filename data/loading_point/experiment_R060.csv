@@ -1,0 +1,8 @@
+u_mm,P_kN,kind,u_allowance_mm,P_allowance_kN,pdf_page,figure,branch,note
+0,0,axis_origin_not_raw_sample,0,0,8,Fig11(a),positive_right_beam_end,离散图读点；不代表完整试验连续曲线
+8,30,approximate_graph_envelope_point,1.5,1.0,8,Fig11(a),positive_right_beam_end,离散图读点；不代表完整试验连续曲线
+16,46,approximate_graph_envelope_point,1.5,1.0,8,Fig11(a),positive_right_beam_end,离散图读点；不代表完整试验连续曲线
+24,49,approximate_graph_envelope_point,1.5,1.0,8,Fig11(a),positive_right_beam_end,离散图读点；不代表完整试验连续曲线
+32,48.5,approximate_graph_envelope_point,1.5,1.0,8,Fig11(a),positive_right_beam_end,离散图读点；不代表完整试验连续曲线
+40,47.5,approximate_graph_envelope_point,1.5,1.0,8,Fig11(a),positive_right_beam_end,离散图读点；不代表完整试验连续曲线
+48,46.5,approximate_graph_envelope_point,1.5,1.0,8,Fig11(a),positive_right_beam_end,离散图读点；不代表完整试验连续曲线

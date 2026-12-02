@@ -1,0 +1,1555 @@
+id,cohort,candidate,route,prediction_kN
+FE-STEEL-E-05,FE validation,original_hyperparameters,CN,813.8872841992852
+FE-STEEL-E-11,FE validation,original_hyperparameters,CN,786.931657852339
+FE-STEEL-E-09,FE validation,original_hyperparameters,CN,952.0993353216352
+FE-SRC-E-07,FE validation,original_hyperparameters,CN,2117.143494577283
+FE-SRC-E-08,FE validation,original_hyperparameters,CN,2155.6041605454466
+FE-SRC-E-09,FE validation,original_hyperparameters,CN,2191.665732354103
+FE-SRC-E-11,FE validation,original_hyperparameters,CN,1869.7379361632463
+FE-SRC-E-12,FE validation,original_hyperparameters,CN,1903.6760430916381
+FE-SRC-E-13,FE validation,original_hyperparameters,CN,1939.9030249130626
+FE-RC-E-04,FE validation,original_hyperparameters,CN,776.2979584299745
+FE-RC-E-05,FE validation,original_hyperparameters,CN,809.7507916758659
+FE-RC-E-09,FE validation,original_hyperparameters,CN,841.4163504122139
+FE-RC-E-13,FE validation,original_hyperparameters,CN,868.6445866948933
+FE-SRC-I-12,FE validation,original_hyperparameters,CN,2983.6642609653236
+FE-SRC-I-13,FE validation,original_hyperparameters,CN,3205.1991950455217
+FE-SRC-I-09,FE validation,original_hyperparameters,CN,1981.049972213111
+FE-SRC-I-07,FE validation,original_hyperparameters,CN,2006.823492479623
+FE-SRC-I-10,FE validation,original_hyperparameters,CN,2204.41646850827
+FE-SRC-I-01,FE validation,original_hyperparameters,CN,1752.6637093483262
+FE-SRC-I-06,FE validation,original_hyperparameters,CN,2478.1459485533173
+FE-SRC-I-03,FE validation,original_hyperparameters,CN,2000.1712404745147
+FE-SRC-I-08,FE validation,original_hyperparameters,CN,2014.2586577037698
+FE-SRC-I-02,FE validation,original_hyperparameters,CN,1544.557589535871
+FE-SRC-I-05,FE validation,original_hyperparameters,CN,3149.5097592803127
+FE-SRC-E-06,FE validation,original_hyperparameters,CN,1429.3649830642507
+FE-SRC-E-10,FE validation,original_hyperparameters,CN,1735.0354253244323
+FE-RC-E-03,FE validation,original_hyperparameters,CN,662.7177851619956
+FE-RC-E-10,FE validation,original_hyperparameters,CN,816.7031971333344
+FE-RC-E-01,FE validation,original_hyperparameters,CN,593.0326081511507
+FE-RC-E-07,FE validation,original_hyperparameters,CN,807.2263694975856
+FE-RC-E-06,FE validation,original_hyperparameters,CN,527.2432775030632
+FE-STEEL-I-12,FE validation,original_hyperparameters,CN,1400.6669358389922
+FE-STEEL-I-03,FE validation,original_hyperparameters,CN,1096.6733709853713
+FE-STEEL-I-01,FE validation,original_hyperparameters,CN,700.7896696125231
+FE-STEEL-I-09,FE validation,original_hyperparameters,CN,1603.258481837617
+FE-STEEL-I-11,FE validation,original_hyperparameters,CN,1273.9758225067058
+FE-STEEL-I-07,FE validation,original_hyperparameters,CN,1067.3163634864916
+FE-STEEL-I-02,FE validation,original_hyperparameters,CN,980.5282486799011
+FE-STEEL-I-08,FE validation,original_hyperparameters,CN,1395.581608352339
+FE-STEEL-I-10,FE validation,original_hyperparameters,CN,953.4504079929368
+FE-STEEL-I-06,FE validation,original_hyperparameters,CN,1076.5111057454603
+FE-STEEL-I-05,FE validation,original_hyperparameters,CN,1191.0179141839606
+FE-STEEL-I-13,FE validation,original_hyperparameters,CN,1020.8798549008867
+FE-STEEL-I-04,FE validation,original_hyperparameters,CN,1156.0172161924452
+FE-RC-E-08,FE validation,original_hyperparameters,CN,798.7349322862999
+FE-RC-E-12,FE validation,original_hyperparameters,CN,1519.5493148588846
+FE-RC-E-11,FE validation,original_hyperparameters,CN,734.9861137917137
+FE-RC-E-02,FE validation,original_hyperparameters,CN,611.0655477976524
+FE-RC-I-05,FE validation,original_hyperparameters,CN,1038.0926642190154
+FE-RC-I-07,FE validation,original_hyperparameters,CN,971.8596655188579
+FE-RC-I-08,FE validation,original_hyperparameters,CN,1422.6530185536838
+FE-RC-I-09,FE validation,original_hyperparameters,CN,1174.0218551067346
+FE-RC-I-13,FE validation,original_hyperparameters,CN,2561.9583944437254
+FE-RC-I-02,FE validation,original_hyperparameters,CN,495.7470783466912
+FE-RC-I-10,FE validation,original_hyperparameters,CN,1945.216573228525
+FE-RC-I-11,FE validation,original_hyperparameters,CN,1558.371443240112
+FE-RC-I-06,FE validation,original_hyperparameters,CN,1263.489751208969
+FE-RC-I-03,FE validation,original_hyperparameters,CN,605.834931170286
+FE-RC-I-12,FE validation,original_hyperparameters,CN,2425.013223598568
+FE-RC-I-04,FE validation,original_hyperparameters,CN,791.5156729787992
+FE-RC-I-01,FE validation,original_hyperparameters,CN,597.2473092697979
+FE-SRC-E-01,FE validation,original_hyperparameters,CN,657.3713017816931
+FE-SRC-E-02,FE validation,original_hyperparameters,CN,1147.6494254053039
+FE-SRC-E-05,FE validation,original_hyperparameters,CN,1639.6039564692455
+FE-SRC-E-04,FE validation,original_hyperparameters,CN,2302.628327779715
+FE-SRC-E-03,FE validation,original_hyperparameters,CN,1411.5675681003765
+FE-SRC-I-04,FE validation,original_hyperparameters,CN,1978.4961042132566
+FE-SRC-I-11,FE validation,original_hyperparameters,CN,2501.73909680632
+FE-STEEL-E-08,FE validation,original_hyperparameters,CN,1436.553264142802
+FE-STEEL-E-02,FE validation,original_hyperparameters,CN,460.67245376893516
+FE-STEEL-E-04,FE validation,original_hyperparameters,CN,853.5057820262924
+FE-STEEL-E-07,FE validation,original_hyperparameters,CN,797.6919220582521
+FE-STEEL-E-12,FE validation,original_hyperparameters,CN,1821.1316856150518
+FE-STEEL-E-03,FE validation,original_hyperparameters,CN,492.3098441931101
+FE-STEEL-E-06,FE validation,original_hyperparameters,CN,1016.6622485339772
+FE-STEEL-E-13,FE validation,original_hyperparameters,CN,1222.8775087825757
+FE-STEEL-E-01,FE validation,original_hyperparameters,CN,441.56069408231633
+FE-STEEL-E-10,FE validation,original_hyperparameters,CN,976.8342161160272
+FE-STEEL-E-05,FE validation,reselected_once,CN,813.8872841992852
+FE-STEEL-E-11,FE validation,reselected_once,CN,786.931657852339
+FE-STEEL-E-09,FE validation,reselected_once,CN,952.0993353216352
+FE-SRC-E-07,FE validation,reselected_once,CN,2117.143494577283
+FE-SRC-E-08,FE validation,reselected_once,CN,2155.6041605454466
+FE-SRC-E-09,FE validation,reselected_once,CN,2191.665732354103
+FE-SRC-E-11,FE validation,reselected_once,CN,1869.7379361632463
+FE-SRC-E-12,FE validation,reselected_once,CN,1903.6760430916381
+FE-SRC-E-13,FE validation,reselected_once,CN,1939.9030249130626
+FE-RC-E-04,FE validation,reselected_once,CN,776.2979584299745
+FE-RC-E-05,FE validation,reselected_once,CN,809.7507916758659
+FE-RC-E-09,FE validation,reselected_once,CN,841.4163504122139
+FE-RC-E-13,FE validation,reselected_once,CN,868.6445866948933
+FE-SRC-I-12,FE validation,reselected_once,CN,2983.6642609653236
+FE-SRC-I-13,FE validation,reselected_once,CN,3205.1991950455217
+FE-SRC-I-09,FE validation,reselected_once,CN,1981.049972213111
+FE-SRC-I-07,FE validation,reselected_once,CN,2006.823492479623
+FE-SRC-I-10,FE validation,reselected_once,CN,2204.41646850827
+FE-SRC-I-01,FE validation,reselected_once,CN,1752.6637093483262
+FE-SRC-I-06,FE validation,reselected_once,CN,2478.1459485533173
+FE-SRC-I-03,FE validation,reselected_once,CN,2000.1712404745147
+FE-SRC-I-08,FE validation,reselected_once,CN,2014.2586577037698
+FE-SRC-I-02,FE validation,reselected_once,CN,1544.557589535871
+FE-SRC-I-05,FE validation,reselected_once,CN,3149.5097592803127
+FE-SRC-E-06,FE validation,reselected_once,CN,1429.3649830642507
+FE-SRC-E-10,FE validation,reselected_once,CN,1735.0354253244323
+FE-RC-E-03,FE validation,reselected_once,CN,662.7177851619956
+FE-RC-E-10,FE validation,reselected_once,CN,816.7031971333344
+FE-RC-E-01,FE validation,reselected_once,CN,593.0326081511507
+FE-RC-E-07,FE validation,reselected_once,CN,807.2263694975856
+FE-RC-E-06,FE validation,reselected_once,CN,527.2432775030632
+FE-STEEL-I-12,FE validation,reselected_once,CN,1400.6669358389922
+FE-STEEL-I-03,FE validation,reselected_once,CN,1096.6733709853713
+FE-STEEL-I-01,FE validation,reselected_once,CN,700.7896696125231
+FE-STEEL-I-09,FE validation,reselected_once,CN,1603.258481837617
+FE-STEEL-I-11,FE validation,reselected_once,CN,1273.9758225067058
+FE-STEEL-I-07,FE validation,reselected_once,CN,1067.3163634864916
+FE-STEEL-I-02,FE validation,reselected_once,CN,980.5282486799011
+FE-STEEL-I-08,FE validation,reselected_once,CN,1395.581608352339
+FE-STEEL-I-10,FE validation,reselected_once,CN,953.4504079929368
+FE-STEEL-I-06,FE validation,reselected_once,CN,1076.5111057454603
+FE-STEEL-I-05,FE validation,reselected_once,CN,1191.0179141839606
+FE-STEEL-I-13,FE validation,reselected_once,CN,1020.8798549008867
+FE-STEEL-I-04,FE validation,reselected_once,CN,1156.0172161924452
+FE-RC-E-08,FE validation,reselected_once,CN,798.7349322862999
+FE-RC-E-12,FE validation,reselected_once,CN,1519.5493148588846
+FE-RC-E-11,FE validation,reselected_once,CN,734.9861137917137
+FE-RC-E-02,FE validation,reselected_once,CN,611.0655477976524
+FE-RC-I-05,FE validation,reselected_once,CN,1038.0926642190154
+FE-RC-I-07,FE validation,reselected_once,CN,971.8596655188579
+FE-RC-I-08,FE validation,reselected_once,CN,1422.6530185536838
+FE-RC-I-09,FE validation,reselected_once,CN,1174.0218551067346
+FE-RC-I-13,FE validation,reselected_once,CN,2561.9583944437254
+FE-RC-I-02,FE validation,reselected_once,CN,495.7470783466912
+FE-RC-I-10,FE validation,reselected_once,CN,1945.216573228525
+FE-RC-I-11,FE validation,reselected_once,CN,1558.371443240112
+FE-RC-I-06,FE validation,reselected_once,CN,1263.489751208969
+FE-RC-I-03,FE validation,reselected_once,CN,605.834931170286
+FE-RC-I-12,FE validation,reselected_once,CN,2425.013223598568
+FE-RC-I-04,FE validation,reselected_once,CN,791.5156729787992
+FE-RC-I-01,FE validation,reselected_once,CN,597.2473092697979
+FE-SRC-E-01,FE validation,reselected_once,CN,657.3713017816931
+FE-SRC-E-02,FE validation,reselected_once,CN,1147.6494254053039
+FE-SRC-E-05,FE validation,reselected_once,CN,1639.6039564692455
+FE-SRC-E-04,FE validation,reselected_once,CN,2302.628327779715
+FE-SRC-E-03,FE validation,reselected_once,CN,1411.5675681003765
+FE-SRC-I-04,FE validation,reselected_once,CN,1978.4961042132566
+FE-SRC-I-11,FE validation,reselected_once,CN,2501.73909680632
+FE-STEEL-E-08,FE validation,reselected_once,CN,1436.553264142802
+FE-STEEL-E-02,FE validation,reselected_once,CN,460.67245376893516
+FE-STEEL-E-04,FE validation,reselected_once,CN,853.5057820262924
+FE-STEEL-E-07,FE validation,reselected_once,CN,797.6919220582521
+FE-STEEL-E-12,FE validation,reselected_once,CN,1821.1316856150518
+FE-STEEL-E-03,FE validation,reselected_once,CN,492.3098441931101
+FE-STEEL-E-06,FE validation,reselected_once,CN,1016.6622485339772
+FE-STEEL-E-13,FE validation,reselected_once,CN,1222.8775087825757
+FE-STEEL-E-01,FE validation,reselected_once,CN,441.56069408231633
+FE-STEEL-E-10,FE validation,reselected_once,CN,976.8342161160272
+FE-STEEL-E-05,FE validation,original_hyperparameters,US,988.8653487360715
+FE-STEEL-E-11,FE validation,original_hyperparameters,US,1227.0743276828177
+FE-STEEL-E-09,FE validation,original_hyperparameters,US,1523.2153137891353
+FE-SRC-E-07,FE validation,original_hyperparameters,US,2474.005623910875
+FE-SRC-E-08,FE validation,original_hyperparameters,US,2554.9778289490982
+FE-SRC-E-09,FE validation,original_hyperparameters,US,2636.6887786318193
+FE-SRC-E-11,FE validation,original_hyperparameters,US,1940.8352826487883
+FE-SRC-E-12,FE validation,original_hyperparameters,US,1987.7563436912214
+FE-SRC-E-13,FE validation,original_hyperparameters,US,2036.8269098389299
+FE-RC-E-04,FE validation,original_hyperparameters,US,846.0244766127644
+FE-RC-E-05,FE validation,original_hyperparameters,US,898.5679887547794
+FE-RC-E-09,FE validation,original_hyperparameters,US,919.7475293813558
+FE-RC-E-13,FE validation,original_hyperparameters,US,987.8721015089404
+FE-SRC-I-12,FE validation,original_hyperparameters,US,4183.625566703618
+FE-SRC-I-13,FE validation,original_hyperparameters,US,3714.1091617993275
+FE-SRC-I-09,FE validation,original_hyperparameters,US,1972.2621916934406
+FE-SRC-I-07,FE validation,original_hyperparameters,US,2074.107317113963
+FE-SRC-I-10,FE validation,original_hyperparameters,US,2668.0684394487052
+FE-SRC-I-01,FE validation,original_hyperparameters,US,1726.755781186215
+FE-SRC-I-06,FE validation,original_hyperparameters,US,2681.904085089439
+FE-SRC-I-03,FE validation,original_hyperparameters,US,2396.9967230088682
+FE-SRC-I-08,FE validation,original_hyperparameters,US,2136.3685195011185
+FE-SRC-I-02,FE validation,original_hyperparameters,US,1551.1656605677429
+FE-SRC-I-05,FE validation,original_hyperparameters,US,3477.7535976471618
+FE-SRC-E-06,FE validation,original_hyperparameters,US,1324.5272178780913
+FE-SRC-E-10,FE validation,original_hyperparameters,US,2028.5583642270676
+FE-RC-E-03,FE validation,original_hyperparameters,US,949.1034187362958
+FE-RC-E-10,FE validation,original_hyperparameters,US,1483.2194147164441
+FE-RC-E-01,FE validation,original_hyperparameters,US,660.616389065521
+FE-RC-E-07,FE validation,original_hyperparameters,US,877.939012291206
+FE-RC-E-06,FE validation,original_hyperparameters,US,612.5756627267574
+FE-STEEL-I-12,FE validation,original_hyperparameters,US,1609.2071505901806
+FE-STEEL-I-03,FE validation,original_hyperparameters,US,1309.6327470162946
+FE-STEEL-I-01,FE validation,original_hyperparameters,US,776.9604760649596
+FE-STEEL-I-09,FE validation,original_hyperparameters,US,1927.7759649211378
+FE-STEEL-I-11,FE validation,original_hyperparameters,US,1365.7745658614185
+FE-STEEL-I-07,FE validation,original_hyperparameters,US,1224.091693977491
+FE-STEEL-I-02,FE validation,original_hyperparameters,US,1094.202047888715
+FE-STEEL-I-08,FE validation,original_hyperparameters,US,1678.3460945034985
+FE-STEEL-I-10,FE validation,original_hyperparameters,US,1088.2891498601196
+FE-STEEL-I-06,FE validation,original_hyperparameters,US,1264.9230026046932
+FE-STEEL-I-05,FE validation,original_hyperparameters,US,1486.8750673361449
+FE-STEEL-I-13,FE validation,original_hyperparameters,US,1202.178301747581
+FE-STEEL-I-04,FE validation,original_hyperparameters,US,1241.994860748445
+FE-RC-E-08,FE validation,original_hyperparameters,US,1257.3950525915777
+FE-RC-E-12,FE validation,original_hyperparameters,US,2137.659381555087
+FE-RC-E-11,FE validation,original_hyperparameters,US,1570.3327874426434
+FE-RC-E-02,FE validation,original_hyperparameters,US,655.4105809812686
+FE-RC-I-05,FE validation,original_hyperparameters,US,1270.0005828344736
+FE-RC-I-07,FE validation,original_hyperparameters,US,1185.044277345904
+FE-RC-I-08,FE validation,original_hyperparameters,US,1878.9502850699648
+FE-RC-I-09,FE validation,original_hyperparameters,US,1445.5668255002474
+FE-RC-I-13,FE validation,original_hyperparameters,US,3403.8493515984264
+FE-RC-I-02,FE validation,original_hyperparameters,US,519.0893734683495
+FE-RC-I-10,FE validation,original_hyperparameters,US,2545.2327691159535
+FE-RC-I-11,FE validation,original_hyperparameters,US,1876.0646654308139
+FE-RC-I-06,FE validation,original_hyperparameters,US,1632.4761197607397
+FE-RC-I-03,FE validation,original_hyperparameters,US,598.9484959393305
+FE-RC-I-12,FE validation,original_hyperparameters,US,3181.204109241849
+FE-RC-I-04,FE validation,original_hyperparameters,US,808.1350404262424
+FE-RC-I-01,FE validation,original_hyperparameters,US,628.5667114133529
+FE-SRC-E-01,FE validation,original_hyperparameters,US,644.9115038560589
+FE-SRC-E-02,FE validation,original_hyperparameters,US,794.557211286945
+FE-SRC-E-05,FE validation,original_hyperparameters,US,1864.7595629442717
+FE-SRC-E-04,FE validation,original_hyperparameters,US,1587.132684716542
+FE-SRC-E-03,FE validation,original_hyperparameters,US,1593.0638978427783
+FE-SRC-I-04,FE validation,original_hyperparameters,US,1863.9426226852565
+FE-SRC-I-11,FE validation,original_hyperparameters,US,3090.358097213847
+FE-STEEL-E-08,FE validation,original_hyperparameters,US,1771.005862989899
+FE-STEEL-E-02,FE validation,original_hyperparameters,US,553.2466948064015
+FE-STEEL-E-04,FE validation,original_hyperparameters,US,1055.1995557802961
+FE-STEEL-E-07,FE validation,original_hyperparameters,US,973.9959788464531
+FE-STEEL-E-12,FE validation,original_hyperparameters,US,2337.2744965507463
+FE-STEEL-E-03,FE validation,original_hyperparameters,US,596.3360303046421
+FE-STEEL-E-06,FE validation,original_hyperparameters,US,1200.498134906008
+FE-STEEL-E-13,FE validation,original_hyperparameters,US,1687.8524044487724
+FE-STEEL-E-01,FE validation,original_hyperparameters,US,462.419487656765
+FE-STEEL-E-10,FE validation,original_hyperparameters,US,1347.1403191551863
+FE-STEEL-E-05,FE validation,reselected_once,US,988.8653487360715
+FE-STEEL-E-11,FE validation,reselected_once,US,1227.0743276828177
+FE-STEEL-E-09,FE validation,reselected_once,US,1523.2153137891353
+FE-SRC-E-07,FE validation,reselected_once,US,2474.005623910875
+FE-SRC-E-08,FE validation,reselected_once,US,2554.9778289490982
+FE-SRC-E-09,FE validation,reselected_once,US,2636.6887786318193
+FE-SRC-E-11,FE validation,reselected_once,US,1940.8352826487883
+FE-SRC-E-12,FE validation,reselected_once,US,1987.7563436912214
+FE-SRC-E-13,FE validation,reselected_once,US,2036.8269098389299
+FE-RC-E-04,FE validation,reselected_once,US,846.0244766127644
+FE-RC-E-05,FE validation,reselected_once,US,898.5679887547794
+FE-RC-E-09,FE validation,reselected_once,US,919.7475293813558
+FE-RC-E-13,FE validation,reselected_once,US,987.8721015089404
+FE-SRC-I-12,FE validation,reselected_once,US,4183.625566703618
+FE-SRC-I-13,FE validation,reselected_once,US,3714.1091617993275
+FE-SRC-I-09,FE validation,reselected_once,US,1972.2621916934406
+FE-SRC-I-07,FE validation,reselected_once,US,2074.107317113963
+FE-SRC-I-10,FE validation,reselected_once,US,2668.0684394487052
+FE-SRC-I-01,FE validation,reselected_once,US,1726.755781186215
+FE-SRC-I-06,FE validation,reselected_once,US,2681.904085089439
+FE-SRC-I-03,FE validation,reselected_once,US,2396.9967230088682
+FE-SRC-I-08,FE validation,reselected_once,US,2136.3685195011185
+FE-SRC-I-02,FE validation,reselected_once,US,1551.1656605677429
+FE-SRC-I-05,FE validation,reselected_once,US,3477.7535976471618
+FE-SRC-E-06,FE validation,reselected_once,US,1324.5272178780913
+FE-SRC-E-10,FE validation,reselected_once,US,2028.5583642270676
+FE-RC-E-03,FE validation,reselected_once,US,949.1034187362958
+FE-RC-E-10,FE validation,reselected_once,US,1483.2194147164441
+FE-RC-E-01,FE validation,reselected_once,US,660.616389065521
+FE-RC-E-07,FE validation,reselected_once,US,877.939012291206
+FE-RC-E-06,FE validation,reselected_once,US,612.5756627267574
+FE-STEEL-I-12,FE validation,reselected_once,US,1609.2071505901806
+FE-STEEL-I-03,FE validation,reselected_once,US,1309.6327470162946
+FE-STEEL-I-01,FE validation,reselected_once,US,776.9604760649596
+FE-STEEL-I-09,FE validation,reselected_once,US,1927.7759649211378
+FE-STEEL-I-11,FE validation,reselected_once,US,1365.7745658614185
+FE-STEEL-I-07,FE validation,reselected_once,US,1224.091693977491
+FE-STEEL-I-02,FE validation,reselected_once,US,1094.202047888715
+FE-STEEL-I-08,FE validation,reselected_once,US,1678.3460945034985
+FE-STEEL-I-10,FE validation,reselected_once,US,1088.2891498601196
+FE-STEEL-I-06,FE validation,reselected_once,US,1264.9230026046932
+FE-STEEL-I-05,FE validation,reselected_once,US,1486.8750673361449
+FE-STEEL-I-13,FE validation,reselected_once,US,1202.178301747581
+FE-STEEL-I-04,FE validation,reselected_once,US,1241.994860748445
+FE-RC-E-08,FE validation,reselected_once,US,1257.3950525915777
+FE-RC-E-12,FE validation,reselected_once,US,2137.659381555087
+FE-RC-E-11,FE validation,reselected_once,US,1570.3327874426434
+FE-RC-E-02,FE validation,reselected_once,US,655.4105809812686
+FE-RC-I-05,FE validation,reselected_once,US,1270.0005828344736
+FE-RC-I-07,FE validation,reselected_once,US,1185.044277345904
+FE-RC-I-08,FE validation,reselected_once,US,1878.9502850699648
+FE-RC-I-09,FE validation,reselected_once,US,1445.5668255002474
+FE-RC-I-13,FE validation,reselected_once,US,3403.8493515984264
+FE-RC-I-02,FE validation,reselected_once,US,519.0893734683495
+FE-RC-I-10,FE validation,reselected_once,US,2545.2327691159535
+FE-RC-I-11,FE validation,reselected_once,US,1876.0646654308139
+FE-RC-I-06,FE validation,reselected_once,US,1632.4761197607397
+FE-RC-I-03,FE validation,reselected_once,US,598.9484959393305
+FE-RC-I-12,FE validation,reselected_once,US,3181.204109241849
+FE-RC-I-04,FE validation,reselected_once,US,808.1350404262424
+FE-RC-I-01,FE validation,reselected_once,US,628.5667114133529
+FE-SRC-E-01,FE validation,reselected_once,US,644.9115038560589
+FE-SRC-E-02,FE validation,reselected_once,US,794.557211286945
+FE-SRC-E-05,FE validation,reselected_once,US,1864.7595629442717
+FE-SRC-E-04,FE validation,reselected_once,US,1587.132684716542
+FE-SRC-E-03,FE validation,reselected_once,US,1593.0638978427783
+FE-SRC-I-04,FE validation,reselected_once,US,1863.9426226852565
+FE-SRC-I-11,FE validation,reselected_once,US,3090.358097213847
+FE-STEEL-E-08,FE validation,reselected_once,US,1771.005862989899
+FE-STEEL-E-02,FE validation,reselected_once,US,553.2466948064015
+FE-STEEL-E-04,FE validation,reselected_once,US,1055.1995557802961
+FE-STEEL-E-07,FE validation,reselected_once,US,973.9959788464531
+FE-STEEL-E-12,FE validation,reselected_once,US,2337.2744965507463
+FE-STEEL-E-03,FE validation,reselected_once,US,596.3360303046421
+FE-STEEL-E-06,FE validation,reselected_once,US,1200.498134906008
+FE-STEEL-E-13,FE validation,reselected_once,US,1687.8524044487724
+FE-STEEL-E-01,FE validation,reselected_once,US,462.419487656765
+FE-STEEL-E-10,FE validation,reselected_once,US,1347.1403191551863
+FE-STEEL-E-05,FE validation,original_hyperparameters,DIRECT,831.2182156002478
+FE-STEEL-E-11,FE validation,original_hyperparameters,DIRECT,864.862849096186
+FE-STEEL-E-09,FE validation,original_hyperparameters,DIRECT,928.6269749737055
+FE-SRC-E-07,FE validation,original_hyperparameters,DIRECT,1944.6657009467694
+FE-SRC-E-08,FE validation,original_hyperparameters,DIRECT,1963.3336083397278
+FE-SRC-E-09,FE validation,original_hyperparameters,DIRECT,1981.4083868493392
+FE-SRC-E-11,FE validation,original_hyperparameters,DIRECT,1778.3248488914128
+FE-SRC-E-12,FE validation,original_hyperparameters,DIRECT,1809.1591992263443
+FE-SRC-E-13,FE validation,original_hyperparameters,DIRECT,1842.831309130191
+FE-RC-E-04,FE validation,original_hyperparameters,DIRECT,761.0981895041733
+FE-RC-E-05,FE validation,original_hyperparameters,DIRECT,776.7399371323199
+FE-RC-E-09,FE validation,original_hyperparameters,DIRECT,829.8306267482718
+FE-RC-E-13,FE validation,original_hyperparameters,DIRECT,858.1215879859859
+FE-SRC-I-12,FE validation,original_hyperparameters,DIRECT,1531.071861531519
+FE-SRC-I-13,FE validation,original_hyperparameters,DIRECT,1573.7568784009086
+FE-SRC-I-09,FE validation,original_hyperparameters,DIRECT,1625.1561659031938
+FE-SRC-I-07,FE validation,original_hyperparameters,DIRECT,1503.0003950892294
+FE-SRC-I-10,FE validation,original_hyperparameters,DIRECT,2134.8932752987403
+FE-SRC-I-01,FE validation,original_hyperparameters,DIRECT,1454.79315569755
+FE-SRC-I-06,FE validation,original_hyperparameters,DIRECT,2130.241755570661
+FE-SRC-I-03,FE validation,original_hyperparameters,DIRECT,1785.1081341442036
+FE-SRC-I-08,FE validation,original_hyperparameters,DIRECT,1844.6259859162135
+FE-SRC-I-02,FE validation,original_hyperparameters,DIRECT,1295.7765907305306
+FE-SRC-I-05,FE validation,original_hyperparameters,DIRECT,2842.2838144217308
+FE-SRC-E-06,FE validation,original_hyperparameters,DIRECT,1500.4625676976916
+FE-SRC-E-10,FE validation,original_hyperparameters,DIRECT,1561.2411332157667
+FE-RC-E-03,FE validation,original_hyperparameters,DIRECT,758.6225450391064
+FE-RC-E-10,FE validation,original_hyperparameters,DIRECT,1373.1703881655455
+FE-RC-E-01,FE validation,original_hyperparameters,DIRECT,777.7340794079357
+FE-RC-E-07,FE validation,original_hyperparameters,DIRECT,931.3379985451763
+FE-RC-E-06,FE validation,original_hyperparameters,DIRECT,433.9931103600051
+FE-STEEL-I-12,FE validation,original_hyperparameters,DIRECT,1313.3209038960451
+FE-STEEL-I-03,FE validation,original_hyperparameters,DIRECT,1288.4058971022957
+FE-STEEL-I-01,FE validation,original_hyperparameters,DIRECT,776.6245283480931
+FE-STEEL-I-09,FE validation,original_hyperparameters,DIRECT,1514.2214144504994
+FE-STEEL-I-11,FE validation,original_hyperparameters,DIRECT,1224.932100608959
+FE-STEEL-I-07,FE validation,original_hyperparameters,DIRECT,1181.7570618532188
+FE-STEEL-I-02,FE validation,original_hyperparameters,DIRECT,1091.9563841325025
+FE-STEEL-I-08,FE validation,original_hyperparameters,DIRECT,1159.0815897731427
+FE-STEEL-I-10,FE validation,original_hyperparameters,DIRECT,1032.3313687707014
+FE-STEEL-I-06,FE validation,original_hyperparameters,DIRECT,1288.5404625701185
+FE-STEEL-I-05,FE validation,original_hyperparameters,DIRECT,1079.168088034519
+FE-STEEL-I-13,FE validation,original_hyperparameters,DIRECT,985.1012026246493
+FE-STEEL-I-04,FE validation,original_hyperparameters,DIRECT,1192.7803966019158
+FE-RC-E-08,FE validation,original_hyperparameters,DIRECT,835.3523139694756
+FE-RC-E-12,FE validation,original_hyperparameters,DIRECT,2259.5636402052637
+FE-RC-E-11,FE validation,original_hyperparameters,DIRECT,1060.3460547924185
+FE-RC-E-02,FE validation,original_hyperparameters,DIRECT,709.4847702234971
+FE-RC-I-05,FE validation,original_hyperparameters,DIRECT,1254.1682069657004
+FE-RC-I-07,FE validation,original_hyperparameters,DIRECT,984.1489557067717
+FE-RC-I-08,FE validation,original_hyperparameters,DIRECT,1918.7714721896868
+FE-RC-I-09,FE validation,original_hyperparameters,DIRECT,1256.121937360888
+FE-RC-I-13,FE validation,original_hyperparameters,DIRECT,3225.0765103637714
+FE-RC-I-02,FE validation,original_hyperparameters,DIRECT,413.6273715077647
+FE-RC-I-10,FE validation,original_hyperparameters,DIRECT,2580.7583874565703
+FE-RC-I-11,FE validation,original_hyperparameters,DIRECT,1601.729164626536
+FE-RC-I-06,FE validation,original_hyperparameters,DIRECT,1571.1291166776311
+FE-RC-I-03,FE validation,original_hyperparameters,DIRECT,494.42438148828904
+FE-RC-I-12,FE validation,original_hyperparameters,DIRECT,2921.937650739653
+FE-RC-I-04,FE validation,original_hyperparameters,DIRECT,688.2706316270148
+FE-RC-I-01,FE validation,original_hyperparameters,DIRECT,638.1071010254146
+FE-SRC-E-01,FE validation,original_hyperparameters,DIRECT,632.5724107598129
+FE-SRC-E-02,FE validation,original_hyperparameters,DIRECT,1041.5522594329714
+FE-SRC-E-05,FE validation,original_hyperparameters,DIRECT,1854.2250923220297
+FE-SRC-E-04,FE validation,original_hyperparameters,DIRECT,2025.0377465520596
+FE-SRC-E-03,FE validation,original_hyperparameters,DIRECT,1583.5553439119124
+FE-SRC-I-04,FE validation,original_hyperparameters,DIRECT,1788.6010811222113
+FE-SRC-I-11,FE validation,original_hyperparameters,DIRECT,2753.630189789256
+FE-STEEL-E-08,FE validation,original_hyperparameters,DIRECT,1511.885713401757
+FE-STEEL-E-02,FE validation,original_hyperparameters,DIRECT,432.63932092603534
+FE-STEEL-E-04,FE validation,original_hyperparameters,DIRECT,929.064406729707
+FE-STEEL-E-07,FE validation,original_hyperparameters,DIRECT,782.0509591347167
+FE-STEEL-E-12,FE validation,original_hyperparameters,DIRECT,1861.690355947434
+FE-STEEL-E-03,FE validation,original_hyperparameters,DIRECT,470.1577213457898
+FE-STEEL-E-06,FE validation,original_hyperparameters,DIRECT,1048.2771730318336
+FE-STEEL-E-13,FE validation,original_hyperparameters,DIRECT,1340.7880226425596
+FE-STEEL-E-01,FE validation,original_hyperparameters,DIRECT,372.1244487862728
+FE-STEEL-E-10,FE validation,original_hyperparameters,DIRECT,1065.7107155709243
+FE-STEEL-E-05,FE validation,reselected_once,DIRECT,831.2182156002478
+FE-STEEL-E-11,FE validation,reselected_once,DIRECT,864.862849096186
+FE-STEEL-E-09,FE validation,reselected_once,DIRECT,928.6269749737055
+FE-SRC-E-07,FE validation,reselected_once,DIRECT,1944.6657009467694
+FE-SRC-E-08,FE validation,reselected_once,DIRECT,1963.3336083397278
+FE-SRC-E-09,FE validation,reselected_once,DIRECT,1981.4083868493392
+FE-SRC-E-11,FE validation,reselected_once,DIRECT,1778.3248488914128
+FE-SRC-E-12,FE validation,reselected_once,DIRECT,1809.1591992263443
+FE-SRC-E-13,FE validation,reselected_once,DIRECT,1842.831309130191
+FE-RC-E-04,FE validation,reselected_once,DIRECT,761.0981895041733
+FE-RC-E-05,FE validation,reselected_once,DIRECT,776.7399371323199
+FE-RC-E-09,FE validation,reselected_once,DIRECT,829.8306267482718
+FE-RC-E-13,FE validation,reselected_once,DIRECT,858.1215879859859
+FE-SRC-I-12,FE validation,reselected_once,DIRECT,1531.071861531519
+FE-SRC-I-13,FE validation,reselected_once,DIRECT,1573.7568784009086
+FE-SRC-I-09,FE validation,reselected_once,DIRECT,1625.1561659031938
+FE-SRC-I-07,FE validation,reselected_once,DIRECT,1503.0003950892294
+FE-SRC-I-10,FE validation,reselected_once,DIRECT,2134.8932752987403
+FE-SRC-I-01,FE validation,reselected_once,DIRECT,1454.79315569755
+FE-SRC-I-06,FE validation,reselected_once,DIRECT,2130.241755570661
+FE-SRC-I-03,FE validation,reselected_once,DIRECT,1785.1081341442036
+FE-SRC-I-08,FE validation,reselected_once,DIRECT,1844.6259859162135
+FE-SRC-I-02,FE validation,reselected_once,DIRECT,1295.7765907305306
+FE-SRC-I-05,FE validation,reselected_once,DIRECT,2842.2838144217308
+FE-SRC-E-06,FE validation,reselected_once,DIRECT,1500.4625676976916
+FE-SRC-E-10,FE validation,reselected_once,DIRECT,1561.2411332157667
+FE-RC-E-03,FE validation,reselected_once,DIRECT,758.6225450391064
+FE-RC-E-10,FE validation,reselected_once,DIRECT,1373.1703881655455
+FE-RC-E-01,FE validation,reselected_once,DIRECT,777.7340794079357
+FE-RC-E-07,FE validation,reselected_once,DIRECT,931.3379985451763
+FE-RC-E-06,FE validation,reselected_once,DIRECT,433.9931103600051
+FE-STEEL-I-12,FE validation,reselected_once,DIRECT,1313.3209038960451
+FE-STEEL-I-03,FE validation,reselected_once,DIRECT,1288.4058971022957
+FE-STEEL-I-01,FE validation,reselected_once,DIRECT,776.6245283480931
+FE-STEEL-I-09,FE validation,reselected_once,DIRECT,1514.2214144504994
+FE-STEEL-I-11,FE validation,reselected_once,DIRECT,1224.932100608959
+FE-STEEL-I-07,FE validation,reselected_once,DIRECT,1181.7570618532188
+FE-STEEL-I-02,FE validation,reselected_once,DIRECT,1091.9563841325025
+FE-STEEL-I-08,FE validation,reselected_once,DIRECT,1159.0815897731427
+FE-STEEL-I-10,FE validation,reselected_once,DIRECT,1032.3313687707014
+FE-STEEL-I-06,FE validation,reselected_once,DIRECT,1288.5404625701185
+FE-STEEL-I-05,FE validation,reselected_once,DIRECT,1079.168088034519
+FE-STEEL-I-13,FE validation,reselected_once,DIRECT,985.1012026246493
+FE-STEEL-I-04,FE validation,reselected_once,DIRECT,1192.7803966019158
+FE-RC-E-08,FE validation,reselected_once,DIRECT,835.3523139694756
+FE-RC-E-12,FE validation,reselected_once,DIRECT,2259.5636402052637
+FE-RC-E-11,FE validation,reselected_once,DIRECT,1060.3460547924185
+FE-RC-E-02,FE validation,reselected_once,DIRECT,709.4847702234971
+FE-RC-I-05,FE validation,reselected_once,DIRECT,1254.1682069657004
+FE-RC-I-07,FE validation,reselected_once,DIRECT,984.1489557067717
+FE-RC-I-08,FE validation,reselected_once,DIRECT,1918.7714721896868
+FE-RC-I-09,FE validation,reselected_once,DIRECT,1256.121937360888
+FE-RC-I-13,FE validation,reselected_once,DIRECT,3225.0765103637714
+FE-RC-I-02,FE validation,reselected_once,DIRECT,413.6273715077647
+FE-RC-I-10,FE validation,reselected_once,DIRECT,2580.7583874565703
+FE-RC-I-11,FE validation,reselected_once,DIRECT,1601.729164626536
+FE-RC-I-06,FE validation,reselected_once,DIRECT,1571.1291166776311
+FE-RC-I-03,FE validation,reselected_once,DIRECT,494.42438148828904
+FE-RC-I-12,FE validation,reselected_once,DIRECT,2921.937650739653
+FE-RC-I-04,FE validation,reselected_once,DIRECT,688.2706316270148
+FE-RC-I-01,FE validation,reselected_once,DIRECT,638.1071010254146
+FE-SRC-E-01,FE validation,reselected_once,DIRECT,632.5724107598129
+FE-SRC-E-02,FE validation,reselected_once,DIRECT,1041.5522594329714
+FE-SRC-E-05,FE validation,reselected_once,DIRECT,1854.2250923220297
+FE-SRC-E-04,FE validation,reselected_once,DIRECT,2025.0377465520596
+FE-SRC-E-03,FE validation,reselected_once,DIRECT,1583.5553439119124
+FE-SRC-I-04,FE validation,reselected_once,DIRECT,1788.6010811222113
+FE-SRC-I-11,FE validation,reselected_once,DIRECT,2753.630189789256
+FE-STEEL-E-08,FE validation,reselected_once,DIRECT,1511.885713401757
+FE-STEEL-E-02,FE validation,reselected_once,DIRECT,432.63932092603534
+FE-STEEL-E-04,FE validation,reselected_once,DIRECT,929.064406729707
+FE-STEEL-E-07,FE validation,reselected_once,DIRECT,782.0509591347167
+FE-STEEL-E-12,FE validation,reselected_once,DIRECT,1861.690355947434
+FE-STEEL-E-03,FE validation,reselected_once,DIRECT,470.1577213457898
+FE-STEEL-E-06,FE validation,reselected_once,DIRECT,1048.2771730318336
+FE-STEEL-E-13,FE validation,reselected_once,DIRECT,1340.7880226425596
+FE-STEEL-E-01,FE validation,reselected_once,DIRECT,372.1244487862728
+FE-STEEL-E-10,FE validation,reselected_once,DIRECT,1065.7107155709243
+REAL-R001,Measured OOF,original_hyperparameters,CN,820.7215995444125
+REAL-R002,Measured OOF,original_hyperparameters,CN,859.4028859195756
+REAL-R003,Measured OOF,original_hyperparameters,CN,839.159115958336
+REAL-R004,Measured OOF,original_hyperparameters,CN,836.5694797632125
+REAL-R005,Measured OOF,original_hyperparameters,CN,818.80212421744
+REAL-R006,Measured OOF,original_hyperparameters,CN,830.3775956744535
+REAL-R007,Measured OOF,original_hyperparameters,CN,851.5125514565108
+REAL-R008,Measured OOF,original_hyperparameters,CN,900.1597688648309
+REAL-R009,Measured OOF,original_hyperparameters,CN,913.1369310397205
+REAL-R010,Measured OOF,original_hyperparameters,CN,890.2232187548179
+REAL-R011,Measured OOF,original_hyperparameters,CN,890.9018699250423
+REAL-R012,Measured OOF,original_hyperparameters,CN,890.9018699250423
+REAL-R031,Measured OOF,original_hyperparameters,CN,814.0833476621766
+REAL-R032,Measured OOF,original_hyperparameters,CN,814.0833476621766
+REAL-R033,Measured OOF,original_hyperparameters,CN,742.5912429114646
+REAL-R090,Measured OOF,original_hyperparameters,CN,195.77825799601948
+REAL-R091,Measured OOF,original_hyperparameters,CN,295.0086842821314
+REAL-R094,Measured OOF,original_hyperparameters,CN,195.77825799601948
+REAL-R095,Measured OOF,original_hyperparameters,CN,197.27305945901634
+REAL-R101,Measured OOF,original_hyperparameters,CN,666.4222289412318
+REAL-R102,Measured OOF,original_hyperparameters,CN,945.5322402351917
+REAL-R103,Measured OOF,original_hyperparameters,CN,919.2915001266664
+REAL-R139,Measured OOF,original_hyperparameters,CN,638.5298061681872
+REAL-R140,Measured OOF,original_hyperparameters,CN,638.5298061681872
+REAL-R001,Measured OOF,reselected_once,CN,820.7215995444125
+REAL-R002,Measured OOF,reselected_once,CN,859.4028859195756
+REAL-R003,Measured OOF,reselected_once,CN,839.159115958336
+REAL-R004,Measured OOF,reselected_once,CN,836.5694797632125
+REAL-R005,Measured OOF,reselected_once,CN,818.80212421744
+REAL-R006,Measured OOF,reselected_once,CN,830.3775956744535
+REAL-R007,Measured OOF,reselected_once,CN,851.5125514565108
+REAL-R008,Measured OOF,reselected_once,CN,900.1597688648309
+REAL-R009,Measured OOF,reselected_once,CN,913.1369310397205
+REAL-R010,Measured OOF,reselected_once,CN,890.2232187548179
+REAL-R011,Measured OOF,reselected_once,CN,890.9018699250423
+REAL-R012,Measured OOF,reselected_once,CN,890.9018699250423
+REAL-R031,Measured OOF,reselected_once,CN,814.0833476621766
+REAL-R032,Measured OOF,reselected_once,CN,814.0833476621766
+REAL-R033,Measured OOF,reselected_once,CN,742.5912429114646
+REAL-R090,Measured OOF,reselected_once,CN,195.77825799601948
+REAL-R091,Measured OOF,reselected_once,CN,295.0086842821314
+REAL-R094,Measured OOF,reselected_once,CN,195.77825799601948
+REAL-R095,Measured OOF,reselected_once,CN,197.27305945901634
+REAL-R101,Measured OOF,reselected_once,CN,666.4222289412318
+REAL-R102,Measured OOF,reselected_once,CN,945.5322402351917
+REAL-R103,Measured OOF,reselected_once,CN,919.2915001266664
+REAL-R139,Measured OOF,reselected_once,CN,638.5298061681872
+REAL-R140,Measured OOF,reselected_once,CN,638.5298061681872
+REAL-R001,Measured OOF,original_hyperparameters,US,925.3993868249545
+REAL-R002,Measured OOF,original_hyperparameters,US,951.6713902312453
+REAL-R003,Measured OOF,original_hyperparameters,US,923.139212398668
+REAL-R004,Measured OOF,original_hyperparameters,US,919.8225381388321
+REAL-R005,Measured OOF,original_hyperparameters,US,913.5338508038665
+REAL-R006,Measured OOF,original_hyperparameters,US,931.9136460683455
+REAL-R007,Measured OOF,original_hyperparameters,US,967.8876880150383
+REAL-R008,Measured OOF,original_hyperparameters,US,991.050765941922
+REAL-R009,Measured OOF,original_hyperparameters,US,1005.712632588744
+REAL-R010,Measured OOF,original_hyperparameters,US,976.658471960744
+REAL-R011,Measured OOF,original_hyperparameters,US,996.095659748392
+REAL-R012,Measured OOF,original_hyperparameters,US,996.095659748392
+REAL-R031,Measured OOF,original_hyperparameters,US,744.3029121993145
+REAL-R032,Measured OOF,original_hyperparameters,US,743.7435591712527
+REAL-R033,Measured OOF,original_hyperparameters,US,743.0291377109816
+REAL-R090,Measured OOF,original_hyperparameters,US,183.52498816546574
+REAL-R091,Measured OOF,original_hyperparameters,US,321.0311006337492
+REAL-R094,Measured OOF,original_hyperparameters,US,183.52498816546574
+REAL-R095,Measured OOF,original_hyperparameters,US,183.58716668331363
+REAL-R101,Measured OOF,original_hyperparameters,US,618.1611605411024
+REAL-R102,Measured OOF,original_hyperparameters,US,599.8294005361365
+REAL-R103,Measured OOF,original_hyperparameters,US,615.6762103676763
+REAL-R139,Measured OOF,original_hyperparameters,US,718.5275338812053
+REAL-R140,Measured OOF,original_hyperparameters,US,722.5377659241313
+REAL-R001,Measured OOF,reselected_once,US,931.4090427578815
+REAL-R002,Measured OOF,reselected_once,US,960.4809663808498
+REAL-R003,Measured OOF,reselected_once,US,931.4090427578815
+REAL-R004,Measured OOF,reselected_once,US,928.0626564750731
+REAL-R005,Measured OOF,reselected_once,US,924.2800244230414
+REAL-R006,Measured OOF,reselected_once,US,943.0060559814576
+REAL-R007,Measured OOF,reselected_once,US,973.536892658975
+REAL-R008,Measured OOF,reselected_once,US,999.0020905227489
+REAL-R009,Measured OOF,reselected_once,US,1013.8171829235155
+REAL-R010,Measured OOF,reselected_once,US,984.3585753962896
+REAL-R011,Measured OOF,reselected_once,US,1006.8788414815932
+REAL-R012,Measured OOF,reselected_once,US,1006.8788414815932
+REAL-R031,Measured OOF,reselected_once,US,708.5350610047371
+REAL-R032,Measured OOF,reselected_once,US,708.5350610047371
+REAL-R033,Measured OOF,reselected_once,US,708.5350610047371
+REAL-R090,Measured OOF,reselected_once,US,169.10249867361438
+REAL-R091,Measured OOF,reselected_once,US,296.84346880026413
+REAL-R094,Measured OOF,reselected_once,US,169.10249867361438
+REAL-R095,Measured OOF,reselected_once,US,169.10249867361438
+REAL-R101,Measured OOF,reselected_once,US,601.929041070582
+REAL-R102,Measured OOF,reselected_once,US,578.3823333324658
+REAL-R103,Measured OOF,reselected_once,US,598.4858406801632
+REAL-R139,Measured OOF,reselected_once,US,695.4767405225168
+REAL-R140,Measured OOF,reselected_once,US,699.2966498563593
+REAL-R001,Measured OOF,original_hyperparameters,DIRECT,1076.0432796161563
+REAL-R002,Measured OOF,original_hyperparameters,DIRECT,1089.8499025449485
+REAL-R003,Measured OOF,original_hyperparameters,DIRECT,1040.7463099914805
+REAL-R004,Measured OOF,original_hyperparameters,DIRECT,1042.9915184737506
+REAL-R005,Measured OOF,original_hyperparameters,DIRECT,1003.6674316269432
+REAL-R006,Measured OOF,original_hyperparameters,DIRECT,1058.7959323497275
+REAL-R007,Measured OOF,original_hyperparameters,DIRECT,1220.1713673137576
+REAL-R008,Measured OOF,original_hyperparameters,DIRECT,1258.7535588051396
+REAL-R009,Measured OOF,original_hyperparameters,DIRECT,1284.3840933757592
+REAL-R010,Measured OOF,original_hyperparameters,DIRECT,1228.1678970739424
+REAL-R011,Measured OOF,original_hyperparameters,DIRECT,1247.4591169812943
+REAL-R012,Measured OOF,original_hyperparameters,DIRECT,1255.542878968463
+REAL-R031,Measured OOF,original_hyperparameters,DIRECT,1724.605956404827
+REAL-R032,Measured OOF,original_hyperparameters,DIRECT,1376.3186028422092
+REAL-R033,Measured OOF,original_hyperparameters,DIRECT,1560.7096285077944
+REAL-R090,Measured OOF,original_hyperparameters,DIRECT,1149.3856236862714
+REAL-R091,Measured OOF,original_hyperparameters,DIRECT,2062.6883963258615
+REAL-R094,Measured OOF,original_hyperparameters,DIRECT,1129.7713222544485
+REAL-R095,Measured OOF,original_hyperparameters,DIRECT,1161.2613321709744
+REAL-R101,Measured OOF,original_hyperparameters,DIRECT,603.4336525267485
+REAL-R102,Measured OOF,original_hyperparameters,DIRECT,763.828334603159
+REAL-R103,Measured OOF,original_hyperparameters,DIRECT,817.4484287339066
+REAL-R139,Measured OOF,original_hyperparameters,DIRECT,473.18559198898777
+REAL-R140,Measured OOF,original_hyperparameters,DIRECT,477.3637863089144
+REAL-R001,Measured OOF,reselected_once,DIRECT,1049.9664046758955
+REAL-R002,Measured OOF,reselected_once,DIRECT,1073.3854249924696
+REAL-R003,Measured OOF,reselected_once,DIRECT,1034.0159180298942
+REAL-R004,Measured OOF,reselected_once,DIRECT,1036.339022199594
+REAL-R005,Measured OOF,reselected_once,DIRECT,1014.116121051101
+REAL-R006,Measured OOF,reselected_once,DIRECT,1067.0584534070133
+REAL-R007,Measured OOF,reselected_once,DIRECT,1252.0954485331217
+REAL-R008,Measured OOF,reselected_once,DIRECT,1298.8608137819565
+REAL-R009,Measured OOF,reselected_once,DIRECT,1315.9767603561572
+REAL-R010,Measured OOF,reselected_once,DIRECT,1270.2998835408096
+REAL-R011,Measured OOF,reselected_once,DIRECT,1307.8127754871075
+REAL-R012,Measured OOF,reselected_once,DIRECT,1314.9319958545968
+REAL-R031,Measured OOF,reselected_once,DIRECT,1328.0683891348413
+REAL-R032,Measured OOF,reselected_once,DIRECT,1165.6255816275184
+REAL-R033,Measured OOF,reselected_once,DIRECT,1245.2716469807594
+REAL-R090,Measured OOF,reselected_once,DIRECT,795.2370354145315
+REAL-R091,Measured OOF,reselected_once,DIRECT,1048.921913921968
+REAL-R094,Measured OOF,reselected_once,DIRECT,798.5322192023626
+REAL-R095,Measured OOF,reselected_once,DIRECT,816.2817977138299
+REAL-R101,Measured OOF,reselected_once,DIRECT,559.0550028245655
+REAL-R102,Measured OOF,reselected_once,DIRECT,757.2011633877516
+REAL-R103,Measured OOF,reselected_once,DIRECT,797.2696136443313
+REAL-R139,Measured OOF,reselected_once,DIRECT,624.6933407414849
+REAL-R140,Measured OOF,reselected_once,DIRECT,631.129399224415
+KITANO-THESIS-SRC-1,Measured OOF,original_hyperparameters,CN,1260.5831077162472
+KITANO-THESIS-SRC-1-BW,Measured OOF,original_hyperparameters,CN,1301.2440693631759
+KITANO-THESIS-SRC-1-BWH,Measured OOF,original_hyperparameters,CN,1517.0425322950719
+KITANO-THESIS-SRC-2-BW,Measured OOF,original_hyperparameters,CN,992.8214258090212
+KITANO-THESIS-SRC-3-BW,Measured OOF,original_hyperparameters,CN,1225.6199381032718
+KITANO-THESIS-SRC-4-W,Measured OOF,original_hyperparameters,CN,1747.678326954756
+KITANO-THESIS-SRC-5-W,Measured OOF,original_hyperparameters,CN,1635.880963927849
+KITANO-THESIS-SRC-6-W,Measured OOF,original_hyperparameters,CN,1268.2188384981928
+REAL-R060,Measured OOF,original_hyperparameters,CN,673.6483701570611
+REAL-R061,Measured OOF,original_hyperparameters,CN,689.1009474284492
+REAL-R062,Measured OOF,original_hyperparameters,CN,686.3320128291869
+REAL-R063,Measured OOF,original_hyperparameters,CN,689.1009474284492
+REAL-R151,Measured OOF,original_hyperparameters,CN,1690.3874928486332
+REAL-R152,Measured OOF,original_hyperparameters,CN,1713.0962400586898
+REAL-R153,Measured OOF,original_hyperparameters,CN,1637.5400258063453
+REAL-R154,Measured OOF,original_hyperparameters,CN,1891.941905631022
+REAL-R155,Measured OOF,original_hyperparameters,CN,1604.9152844619423
+REAL-R165,Measured OOF,original_hyperparameters,CN,1343.8327935065947
+KITANO-THESIS-SRC-1,Measured OOF,reselected_once,CN,1260.5831077162472
+KITANO-THESIS-SRC-1-BW,Measured OOF,reselected_once,CN,1301.2440693631759
+KITANO-THESIS-SRC-1-BWH,Measured OOF,reselected_once,CN,1517.0425322950719
+KITANO-THESIS-SRC-2-BW,Measured OOF,reselected_once,CN,992.8214258090212
+KITANO-THESIS-SRC-3-BW,Measured OOF,reselected_once,CN,1225.6199381032718
+KITANO-THESIS-SRC-4-W,Measured OOF,reselected_once,CN,1747.678326954756
+KITANO-THESIS-SRC-5-W,Measured OOF,reselected_once,CN,1635.880963927849
+KITANO-THESIS-SRC-6-W,Measured OOF,reselected_once,CN,1268.2188384981928
+REAL-R060,Measured OOF,reselected_once,CN,673.6483701570611
+REAL-R061,Measured OOF,reselected_once,CN,689.1009474284492
+REAL-R062,Measured OOF,reselected_once,CN,686.3320128291869
+REAL-R063,Measured OOF,reselected_once,CN,689.1009474284492
+REAL-R151,Measured OOF,reselected_once,CN,1690.3874928486332
+REAL-R152,Measured OOF,reselected_once,CN,1713.0962400586898
+REAL-R153,Measured OOF,reselected_once,CN,1637.5400258063453
+REAL-R154,Measured OOF,reselected_once,CN,1891.941905631022
+REAL-R155,Measured OOF,reselected_once,CN,1604.9152844619423
+REAL-R165,Measured OOF,reselected_once,CN,1343.8327935065947
+KITANO-THESIS-SRC-1,Measured OOF,original_hyperparameters,US,1223.1959766587918
+KITANO-THESIS-SRC-1-BW,Measured OOF,original_hyperparameters,US,1182.4263089679625
+KITANO-THESIS-SRC-1-BWH,Measured OOF,original_hyperparameters,US,1356.344027750601
+KITANO-THESIS-SRC-2-BW,Measured OOF,original_hyperparameters,US,1163.5463812360395
+KITANO-THESIS-SRC-3-BW,Measured OOF,original_hyperparameters,US,1176.62223950899
+KITANO-THESIS-SRC-4-W,Measured OOF,original_hyperparameters,US,1679.0659177636785
+KITANO-THESIS-SRC-5-W,Measured OOF,original_hyperparameters,US,1672.227232568155
+KITANO-THESIS-SRC-6-W,Measured OOF,original_hyperparameters,US,1390.9131931712657
+REAL-R060,Measured OOF,original_hyperparameters,US,651.0243004901155
+REAL-R061,Measured OOF,original_hyperparameters,US,649.2409735695122
+REAL-R062,Measured OOF,original_hyperparameters,US,648.6453919803112
+REAL-R063,Measured OOF,original_hyperparameters,US,649.2409735695122
+REAL-R151,Measured OOF,original_hyperparameters,US,1220.5191549772492
+REAL-R152,Measured OOF,original_hyperparameters,US,1514.3473527211418
+REAL-R153,Measured OOF,original_hyperparameters,US,1547.9652400923694
+REAL-R154,Measured OOF,original_hyperparameters,US,1433.911453273937
+REAL-R155,Measured OOF,original_hyperparameters,US,1449.8523179127492
+REAL-R165,Measured OOF,original_hyperparameters,US,1035.435586479098
+KITANO-THESIS-SRC-1,Measured OOF,reselected_once,US,1387.3176154046307
+KITANO-THESIS-SRC-1-BW,Measured OOF,reselected_once,US,1344.2501164864523
+KITANO-THESIS-SRC-1-BWH,Measured OOF,reselected_once,US,1524.748488952764
+KITANO-THESIS-SRC-2-BW,Measured OOF,reselected_once,US,1336.439982965912
+KITANO-THESIS-SRC-3-BW,Measured OOF,reselected_once,US,1338.3134964720846
+KITANO-THESIS-SRC-4-W,Measured OOF,reselected_once,US,1859.1943693465582
+KITANO-THESIS-SRC-5-W,Measured OOF,reselected_once,US,1860.4386782230608
+KITANO-THESIS-SRC-6-W,Measured OOF,reselected_once,US,1584.6602112571402
+REAL-R060,Measured OOF,reselected_once,US,643.1648210817442
+REAL-R061,Measured OOF,reselected_once,US,642.5770181263304
+REAL-R062,Measured OOF,reselected_once,US,642.3804685438632
+REAL-R063,Measured OOF,reselected_once,US,642.5770181263304
+REAL-R151,Measured OOF,reselected_once,US,1372.8224860024754
+REAL-R152,Measured OOF,reselected_once,US,1663.0570669503313
+REAL-R153,Measured OOF,reselected_once,US,1703.9056511792598
+REAL-R154,Measured OOF,reselected_once,US,1550.6379748868108
+REAL-R155,Measured OOF,reselected_once,US,1584.1299250308957
+REAL-R165,Measured OOF,reselected_once,US,982.9013225892273
+KITANO-THESIS-SRC-1,Measured OOF,original_hyperparameters,DIRECT,2383.7337991002278
+KITANO-THESIS-SRC-1-BW,Measured OOF,original_hyperparameters,DIRECT,2355.861020976231
+KITANO-THESIS-SRC-1-BWH,Measured OOF,original_hyperparameters,DIRECT,2355.861020976231
+KITANO-THESIS-SRC-2-BW,Measured OOF,original_hyperparameters,DIRECT,2153.1959118978148
+KITANO-THESIS-SRC-3-BW,Measured OOF,original_hyperparameters,DIRECT,2511.3142532774827
+KITANO-THESIS-SRC-4-W,Measured OOF,original_hyperparameters,DIRECT,3480.9661822167745
+KITANO-THESIS-SRC-5-W,Measured OOF,original_hyperparameters,DIRECT,2713.9217195383017
+KITANO-THESIS-SRC-6-W,Measured OOF,original_hyperparameters,DIRECT,2510.8432101339044
+REAL-R060,Measured OOF,original_hyperparameters,DIRECT,337.22302834395856
+REAL-R061,Measured OOF,original_hyperparameters,DIRECT,351.5389840142183
+REAL-R062,Measured OOF,original_hyperparameters,DIRECT,363.5049499319503
+REAL-R063,Measured OOF,original_hyperparameters,DIRECT,351.5389840142183
+REAL-R151,Measured OOF,original_hyperparameters,DIRECT,1791.9320182931276
+REAL-R152,Measured OOF,original_hyperparameters,DIRECT,2303.2717968849524
+REAL-R153,Measured OOF,original_hyperparameters,DIRECT,1355.1408928873957
+REAL-R154,Measured OOF,original_hyperparameters,DIRECT,2303.2717968849524
+REAL-R155,Measured OOF,original_hyperparameters,DIRECT,2426.0906794560824
+REAL-R165,Measured OOF,original_hyperparameters,DIRECT,1538.181671043906
+KITANO-THESIS-SRC-1,Measured OOF,reselected_once,DIRECT,1201.1478816069502
+KITANO-THESIS-SRC-1-BW,Measured OOF,reselected_once,DIRECT,1191.5026725648338
+KITANO-THESIS-SRC-1-BWH,Measured OOF,reselected_once,DIRECT,1191.5026725648338
+KITANO-THESIS-SRC-2-BW,Measured OOF,reselected_once,DIRECT,1150.6712625263292
+KITANO-THESIS-SRC-3-BW,Measured OOF,reselected_once,DIRECT,1243.5835864268004
+KITANO-THESIS-SRC-4-W,Measured OOF,reselected_once,DIRECT,1687.0705981682845
+KITANO-THESIS-SRC-5-W,Measured OOF,reselected_once,DIRECT,1363.9265771542482
+KITANO-THESIS-SRC-6-W,Measured OOF,reselected_once,DIRECT,1210.1160837648172
+REAL-R060,Measured OOF,reselected_once,DIRECT,396.7993180882282
+REAL-R061,Measured OOF,reselected_once,DIRECT,416.8002761682531
+REAL-R062,Measured OOF,reselected_once,DIRECT,437.6681396714953
+REAL-R063,Measured OOF,reselected_once,DIRECT,416.8002761682531
+REAL-R151,Measured OOF,reselected_once,DIRECT,1266.380240015789
+REAL-R152,Measured OOF,reselected_once,DIRECT,1239.7660218770536
+REAL-R153,Measured OOF,reselected_once,DIRECT,1105.4995350820136
+REAL-R154,Measured OOF,reselected_once,DIRECT,1239.7660218770536
+REAL-R155,Measured OOF,reselected_once,DIRECT,1249.1238615647057
+REAL-R165,Measured OOF,reselected_once,DIRECT,1196.569793328372
+ADACHI2008-S390-L10,Measured OOF,original_hyperparameters,CN,1145.6532282642465
+ADACHI2008-S390-L14,Measured OOF,original_hyperparameters,CN,1145.6532282642465
+ADACHI2008-S490-L14,Measured OOF,original_hyperparameters,CN,1145.6532282642465
+REAL-R013,Measured OOF,original_hyperparameters,CN,797.4258137423484
+REAL-R014,Measured OOF,original_hyperparameters,CN,757.3851935302177
+REAL-R015,Measured OOF,original_hyperparameters,CN,771.4362713539737
+REAL-R016,Measured OOF,original_hyperparameters,CN,795.7899599833768
+REAL-R048,Measured OOF,original_hyperparameters,CN,4936.801261707103
+REAL-R049,Measured OOF,original_hyperparameters,CN,3227.805289916633
+REAL-R050,Measured OOF,original_hyperparameters,CN,1869.2302599455
+REAL-R146,Measured OOF,original_hyperparameters,CN,568.9051710435932
+REAL-R147,Measured OOF,original_hyperparameters,CN,579.8359883888961
+REAL-R148,Measured OOF,original_hyperparameters,CN,377.274050809245
+REAL-R149,Measured OOF,original_hyperparameters,CN,377.274050809245
+REAL-R150,Measured OOF,original_hyperparameters,CN,364.07586926157927
+REAL-R174,Measured OOF,original_hyperparameters,CN,781.1374433322486
+REAL-R175,Measured OOF,original_hyperparameters,CN,908.306589904786
+REAL-R176,Measured OOF,original_hyperparameters,CN,929.0649388700485
+REAL-R177,Measured OOF,original_hyperparameters,CN,929.0649388700485
+REAL-R178,Measured OOF,original_hyperparameters,CN,929.0649388700485
+ADACHI2008-S390-L10,Measured OOF,reselected_once,CN,1145.6532282642465
+ADACHI2008-S390-L14,Measured OOF,reselected_once,CN,1145.6532282642465
+ADACHI2008-S490-L14,Measured OOF,reselected_once,CN,1145.6532282642465
+REAL-R013,Measured OOF,reselected_once,CN,797.4258137423484
+REAL-R014,Measured OOF,reselected_once,CN,757.3851935302177
+REAL-R015,Measured OOF,reselected_once,CN,771.4362713539737
+REAL-R016,Measured OOF,reselected_once,CN,795.7899599833768
+REAL-R048,Measured OOF,reselected_once,CN,4936.801261707103
+REAL-R049,Measured OOF,reselected_once,CN,3227.805289916633
+REAL-R050,Measured OOF,reselected_once,CN,1869.2302599455
+REAL-R146,Measured OOF,reselected_once,CN,568.9051710435932
+REAL-R147,Measured OOF,reselected_once,CN,579.8359883888961
+REAL-R148,Measured OOF,reselected_once,CN,377.274050809245
+REAL-R149,Measured OOF,reselected_once,CN,377.274050809245
+REAL-R150,Measured OOF,reselected_once,CN,364.07586926157927
+REAL-R174,Measured OOF,reselected_once,CN,781.1374433322486
+REAL-R175,Measured OOF,reselected_once,CN,908.306589904786
+REAL-R176,Measured OOF,reselected_once,CN,929.0649388700485
+REAL-R177,Measured OOF,reselected_once,CN,929.0649388700485
+REAL-R178,Measured OOF,reselected_once,CN,929.0649388700485
+ADACHI2008-S390-L10,Measured OOF,original_hyperparameters,US,1604.0920748934468
+ADACHI2008-S390-L14,Measured OOF,original_hyperparameters,US,1604.0920748934468
+ADACHI2008-S490-L14,Measured OOF,original_hyperparameters,US,1604.0920748934468
+REAL-R013,Measured OOF,original_hyperparameters,US,621.5709705442273
+REAL-R014,Measured OOF,original_hyperparameters,US,585.5177223387168
+REAL-R015,Measured OOF,original_hyperparameters,US,598.4428906927601
+REAL-R016,Measured OOF,original_hyperparameters,US,621.373346538546
+REAL-R048,Measured OOF,original_hyperparameters,US,4442.232442937837
+REAL-R049,Measured OOF,original_hyperparameters,US,3225.537419552736
+REAL-R050,Measured OOF,original_hyperparameters,US,1805.4225872769437
+REAL-R146,Measured OOF,original_hyperparameters,US,689.6632039165706
+REAL-R147,Measured OOF,original_hyperparameters,US,693.0426681183018
+REAL-R148,Measured OOF,original_hyperparameters,US,425.9661836880897
+REAL-R149,Measured OOF,original_hyperparameters,US,425.4827291778311
+REAL-R150,Measured OOF,original_hyperparameters,US,424.4058364244484
+REAL-R174,Measured OOF,original_hyperparameters,US,978.333821062012
+REAL-R175,Measured OOF,original_hyperparameters,US,1095.4437212030593
+REAL-R176,Measured OOF,original_hyperparameters,US,1026.944895141734
+REAL-R177,Measured OOF,original_hyperparameters,US,1026.944895141734
+REAL-R178,Measured OOF,original_hyperparameters,US,1026.944895141734
+ADACHI2008-S390-L10,Measured OOF,reselected_once,US,1596.1244367708043
+ADACHI2008-S390-L14,Measured OOF,reselected_once,US,1596.1244367708043
+ADACHI2008-S490-L14,Measured OOF,reselected_once,US,1596.1244367708043
+REAL-R013,Measured OOF,reselected_once,US,663.1006125248269
+REAL-R014,Measured OOF,reselected_once,US,626.2989683141003
+REAL-R015,Measured OOF,reselected_once,US,640.7330833391222
+REAL-R016,Measured OOF,reselected_once,US,661.6579068128163
+REAL-R048,Measured OOF,reselected_once,US,4517.393516633095
+REAL-R049,Measured OOF,reselected_once,US,3278.115152251762
+REAL-R050,Measured OOF,reselected_once,US,1861.2671694015019
+REAL-R146,Measured OOF,reselected_once,US,691.5762832223704
+REAL-R147,Measured OOF,reselected_once,US,691.5762832223704
+REAL-R148,Measured OOF,reselected_once,US,421.00827666488055
+REAL-R149,Measured OOF,reselected_once,US,421.00827666488055
+REAL-R150,Measured OOF,reselected_once,US,421.00827666488055
+REAL-R174,Measured OOF,reselected_once,US,978.1660340090143
+REAL-R175,Measured OOF,reselected_once,US,1101.9842987046727
+REAL-R176,Measured OOF,reselected_once,US,1033.7081651895749
+REAL-R177,Measured OOF,reselected_once,US,1033.7081651895749
+REAL-R178,Measured OOF,reselected_once,US,1033.7081651895749
+ADACHI2008-S390-L10,Measured OOF,original_hyperparameters,DIRECT,1041.5541588975798
+ADACHI2008-S390-L14,Measured OOF,original_hyperparameters,DIRECT,1041.5541588975798
+ADACHI2008-S490-L14,Measured OOF,original_hyperparameters,DIRECT,1041.5541588975798
+REAL-R013,Measured OOF,original_hyperparameters,DIRECT,642.8586023519198
+REAL-R014,Measured OOF,original_hyperparameters,DIRECT,614.7301610956014
+REAL-R015,Measured OOF,original_hyperparameters,DIRECT,626.0109269287889
+REAL-R016,Measured OOF,original_hyperparameters,DIRECT,641.4685689231278
+REAL-R048,Measured OOF,original_hyperparameters,DIRECT,3768.2512389383123
+REAL-R049,Measured OOF,original_hyperparameters,DIRECT,3865.6804411979842
+REAL-R050,Measured OOF,original_hyperparameters,DIRECT,2553.1360609384856
+REAL-R146,Measured OOF,original_hyperparameters,DIRECT,628.74297531272
+REAL-R147,Measured OOF,original_hyperparameters,DIRECT,650.1100068004336
+REAL-R148,Measured OOF,original_hyperparameters,DIRECT,627.9108447432071
+REAL-R149,Measured OOF,original_hyperparameters,DIRECT,625.3736213535575
+REAL-R150,Measured OOF,original_hyperparameters,DIRECT,663.8628023476516
+REAL-R174,Measured OOF,original_hyperparameters,DIRECT,1015.7175704934006
+REAL-R175,Measured OOF,original_hyperparameters,DIRECT,1156.1939228849135
+REAL-R176,Measured OOF,original_hyperparameters,DIRECT,1175.407307677134
+REAL-R177,Measured OOF,original_hyperparameters,DIRECT,1175.407307677134
+REAL-R178,Measured OOF,original_hyperparameters,DIRECT,1175.407307677134
+ADACHI2008-S390-L10,Measured OOF,reselected_once,DIRECT,1041.5541588975798
+ADACHI2008-S390-L14,Measured OOF,reselected_once,DIRECT,1041.5541588975798
+ADACHI2008-S490-L14,Measured OOF,reselected_once,DIRECT,1041.5541588975798
+REAL-R013,Measured OOF,reselected_once,DIRECT,642.8586023519198
+REAL-R014,Measured OOF,reselected_once,DIRECT,614.7301610956014
+REAL-R015,Measured OOF,reselected_once,DIRECT,626.0109269287889
+REAL-R016,Measured OOF,reselected_once,DIRECT,641.4685689231278
+REAL-R048,Measured OOF,reselected_once,DIRECT,3768.2512389383123
+REAL-R049,Measured OOF,reselected_once,DIRECT,3865.6804411979842
+REAL-R050,Measured OOF,reselected_once,DIRECT,2553.1360609384856
+REAL-R146,Measured OOF,reselected_once,DIRECT,628.74297531272
+REAL-R147,Measured OOF,reselected_once,DIRECT,650.1100068004336
+REAL-R148,Measured OOF,reselected_once,DIRECT,627.9108447432071
+REAL-R149,Measured OOF,reselected_once,DIRECT,625.3736213535575
+REAL-R150,Measured OOF,reselected_once,DIRECT,663.8628023476516
+REAL-R174,Measured OOF,reselected_once,DIRECT,1015.7175704934006
+REAL-R175,Measured OOF,reselected_once,DIRECT,1156.1939228849135
+REAL-R176,Measured OOF,reselected_once,DIRECT,1175.407307677134
+REAL-R177,Measured OOF,reselected_once,DIRECT,1175.407307677134
+REAL-R178,Measured OOF,reselected_once,DIRECT,1175.407307677134
+FUJIWARA1999-NO1,Measured OOF,original_hyperparameters,CN,2342.349597119265
+FUJIWARA1999-NO2,Measured OOF,original_hyperparameters,CN,2486.8774783634603
+JPN1981-I-B6M2N,Measured OOF,original_hyperparameters,CN,653.650300123082
+JPN1981-I-B6M4N,Measured OOF,original_hyperparameters,CN,619.3464569020524
+JPN1981-I-B6R2N,Measured OOF,original_hyperparameters,CN,607.7324529293467
+JPN86-E-B0M,Measured OOF,original_hyperparameters,CN,300.8744737606198
+JPN86-E-B10M,Measured OOF,original_hyperparameters,CN,499.5849705481436
+JPN86-E-B6M,Measured OOF,original_hyperparameters,CN,449.8267968416355
+JPN86-E-B8M,Measured OOF,original_hyperparameters,CN,451.45551043211
+JPN86-I-B0M,Measured OOF,original_hyperparameters,CN,374.98599954465743
+JPN86-I-B10M,Measured OOF,original_hyperparameters,CN,691.3039245014196
+JPN86-I-B6M,Measured OOF,original_hyperparameters,CN,507.32183257252353
+JPN86-I-B8M,Measured OOF,original_hyperparameters,CN,567.2847512803744
+MATSUURA2017-NO1,Measured OOF,original_hyperparameters,CN,1369.071088795189
+MATSUURA2017-NO2,Measured OOF,original_hyperparameters,CN,1044.3550259312767
+MATSUURA2017-NO3,Measured OOF,original_hyperparameters,CN,1369.071088795189
+REAL-R017,Measured OOF,original_hyperparameters,CN,522.8847450108766
+REAL-R018,Measured OOF,original_hyperparameters,CN,522.8847450108766
+REAL-R019,Measured OOF,original_hyperparameters,CN,523.456956913671
+REAL-R020,Measured OOF,original_hyperparameters,CN,542.5888884522592
+REAL-R021,Measured OOF,original_hyperparameters,CN,543.1320889686325
+REAL-R034,Measured OOF,original_hyperparameters,CN,826.0122244788116
+REAL-R035,Measured OOF,original_hyperparameters,CN,869.5550457922799
+REAL-R036,Measured OOF,original_hyperparameters,CN,869.8116116178265
+REAL-R037,Measured OOF,original_hyperparameters,CN,869.8116116178265
+REAL-R038,Measured OOF,original_hyperparameters,CN,869.8116116178265
+REAL-R039,Measured OOF,original_hyperparameters,CN,576.6769727551374
+REAL-R040,Measured OOF,original_hyperparameters,CN,587.3083624641339
+REAL-R041,Measured OOF,original_hyperparameters,CN,721.9573133641005
+REAL-R042,Measured OOF,original_hyperparameters,CN,883.7103596165344
+REAL-R051,Measured OOF,original_hyperparameters,CN,540.1234928670988
+REAL-R052,Measured OOF,original_hyperparameters,CN,546.8933166315277
+REAL-R053,Measured OOF,original_hyperparameters,CN,534.1418647616234
+REAL-R054,Measured OOF,original_hyperparameters,CN,537.0763221339996
+REAL-R055,Measured OOF,original_hyperparameters,CN,540.3205973765566
+REAL-R056,Measured OOF,original_hyperparameters,CN,551.2991642425644
+REAL-R057,Measured OOF,original_hyperparameters,CN,413.3213719630801
+REAL-R058,Measured OOF,original_hyperparameters,CN,419.6112193837238
+REAL-R059,Measured OOF,original_hyperparameters,CN,416.8708687303374
+REAL-R120,Measured OOF,original_hyperparameters,CN,584.4175866558448
+REAL-R121,Measured OOF,original_hyperparameters,CN,577.9356423968227
+REAL-R122,Measured OOF,original_hyperparameters,CN,559.3151243189677
+REAL-R123,Measured OOF,original_hyperparameters,CN,528.0934001137815
+REAL-R124,Measured OOF,original_hyperparameters,CN,559.0821109908526
+REAL-R125,Measured OOF,original_hyperparameters,CN,417.91803353247997
+REAL-R126,Measured OOF,original_hyperparameters,CN,440.99167440338186
+REAL-R127,Measured OOF,original_hyperparameters,CN,440.80795518454454
+FUJIWARA1999-NO1,Measured OOF,reselected_once,CN,2342.349597119265
+FUJIWARA1999-NO2,Measured OOF,reselected_once,CN,2486.8774783634603
+JPN1981-I-B6M2N,Measured OOF,reselected_once,CN,653.650300123082
+JPN1981-I-B6M4N,Measured OOF,reselected_once,CN,619.3464569020524
+JPN1981-I-B6R2N,Measured OOF,reselected_once,CN,607.7324529293467
+JPN86-E-B0M,Measured OOF,reselected_once,CN,300.8744737606198
+JPN86-E-B10M,Measured OOF,reselected_once,CN,499.5849705481436
+JPN86-E-B6M,Measured OOF,reselected_once,CN,449.8267968416355
+JPN86-E-B8M,Measured OOF,reselected_once,CN,451.45551043211
+JPN86-I-B0M,Measured OOF,reselected_once,CN,374.98599954465743
+JPN86-I-B10M,Measured OOF,reselected_once,CN,691.3039245014196
+JPN86-I-B6M,Measured OOF,reselected_once,CN,507.32183257252353
+JPN86-I-B8M,Measured OOF,reselected_once,CN,567.2847512803744
+MATSUURA2017-NO1,Measured OOF,reselected_once,CN,1369.071088795189
+MATSUURA2017-NO2,Measured OOF,reselected_once,CN,1044.3550259312767
+MATSUURA2017-NO3,Measured OOF,reselected_once,CN,1369.071088795189
+REAL-R017,Measured OOF,reselected_once,CN,522.8847450108766
+REAL-R018,Measured OOF,reselected_once,CN,522.8847450108766
+REAL-R019,Measured OOF,reselected_once,CN,523.456956913671
+REAL-R020,Measured OOF,reselected_once,CN,542.5888884522592
+REAL-R021,Measured OOF,reselected_once,CN,543.1320889686325
+REAL-R034,Measured OOF,reselected_once,CN,826.0122244788116
+REAL-R035,Measured OOF,reselected_once,CN,869.5550457922799
+REAL-R036,Measured OOF,reselected_once,CN,869.8116116178265
+REAL-R037,Measured OOF,reselected_once,CN,869.8116116178265
+REAL-R038,Measured OOF,reselected_once,CN,869.8116116178265
+REAL-R039,Measured OOF,reselected_once,CN,576.6769727551374
+REAL-R040,Measured OOF,reselected_once,CN,587.3083624641339
+REAL-R041,Measured OOF,reselected_once,CN,721.9573133641005
+REAL-R042,Measured OOF,reselected_once,CN,883.7103596165344
+REAL-R051,Measured OOF,reselected_once,CN,540.1234928670988
+REAL-R052,Measured OOF,reselected_once,CN,546.8933166315277
+REAL-R053,Measured OOF,reselected_once,CN,534.1418647616234
+REAL-R054,Measured OOF,reselected_once,CN,537.0763221339996
+REAL-R055,Measured OOF,reselected_once,CN,540.3205973765566
+REAL-R056,Measured OOF,reselected_once,CN,551.2991642425644
+REAL-R057,Measured OOF,reselected_once,CN,413.3213719630801
+REAL-R058,Measured OOF,reselected_once,CN,419.6112193837238
+REAL-R059,Measured OOF,reselected_once,CN,416.8708687303374
+REAL-R120,Measured OOF,reselected_once,CN,584.4175866558448
+REAL-R121,Measured OOF,reselected_once,CN,577.9356423968227
+REAL-R122,Measured OOF,reselected_once,CN,559.3151243189677
+REAL-R123,Measured OOF,reselected_once,CN,528.0934001137815
+REAL-R124,Measured OOF,reselected_once,CN,559.0821109908526
+REAL-R125,Measured OOF,reselected_once,CN,417.91803353247997
+REAL-R126,Measured OOF,reselected_once,CN,440.99167440338186
+REAL-R127,Measured OOF,reselected_once,CN,440.80795518454454
+FUJIWARA1999-NO1,Measured OOF,original_hyperparameters,US,1868.9187344008856
+FUJIWARA1999-NO2,Measured OOF,original_hyperparameters,US,1999.32963652376
+JPN1981-I-B6M2N,Measured OOF,original_hyperparameters,US,731.9262547682885
+JPN1981-I-B6M4N,Measured OOF,original_hyperparameters,US,746.9387493328077
+JPN1981-I-B6R2N,Measured OOF,original_hyperparameters,US,731.9262547682885
+JPN86-E-B0M,Measured OOF,original_hyperparameters,US,434.92596656543793
+JPN86-E-B10M,Measured OOF,original_hyperparameters,US,593.7430158379364
+JPN86-E-B6M,Measured OOF,original_hyperparameters,US,595.2261582197592
+JPN86-E-B8M,Measured OOF,original_hyperparameters,US,597.3812233971732
+JPN86-I-B0M,Measured OOF,original_hyperparameters,US,424.357278212502
+JPN86-I-B10M,Measured OOF,original_hyperparameters,US,821.9516809017671
+JPN86-I-B6M,Measured OOF,original_hyperparameters,US,695.3076736902588
+JPN86-I-B8M,Measured OOF,original_hyperparameters,US,775.6058710872825
+MATSUURA2017-NO1,Measured OOF,original_hyperparameters,US,729.2487144243668
+MATSUURA2017-NO2,Measured OOF,original_hyperparameters,US,730.9907166311626
+MATSUURA2017-NO3,Measured OOF,original_hyperparameters,US,738.2525804492451
+REAL-R017,Measured OOF,original_hyperparameters,US,494.7714786083137
+REAL-R018,Measured OOF,original_hyperparameters,US,494.7714786083137
+REAL-R019,Measured OOF,original_hyperparameters,US,495.38116412577426
+REAL-R020,Measured OOF,original_hyperparameters,US,635.5782805821531
+REAL-R021,Measured OOF,original_hyperparameters,US,636.2384857070657
+REAL-R034,Measured OOF,original_hyperparameters,US,1042.2166997511404
+REAL-R035,Measured OOF,original_hyperparameters,US,1073.8596470962045
+REAL-R036,Measured OOF,original_hyperparameters,US,1073.0422319501179
+REAL-R037,Measured OOF,original_hyperparameters,US,1176.6660326212839
+REAL-R038,Measured OOF,original_hyperparameters,US,1031.459160358988
+REAL-R039,Measured OOF,original_hyperparameters,US,393.732362567221
+REAL-R040,Measured OOF,original_hyperparameters,US,377.9456753664851
+REAL-R041,Measured OOF,original_hyperparameters,US,541.3329952844325
+REAL-R042,Measured OOF,original_hyperparameters,US,535.402140036466
+REAL-R051,Measured OOF,original_hyperparameters,US,671.647840263367
+REAL-R052,Measured OOF,original_hyperparameters,US,648.407712171202
+REAL-R053,Measured OOF,original_hyperparameters,US,619.2970365792486
+REAL-R054,Measured OOF,original_hyperparameters,US,658.3738208291566
+REAL-R055,Measured OOF,original_hyperparameters,US,628.6582914115153
+REAL-R056,Measured OOF,original_hyperparameters,US,650.9452821411238
+REAL-R057,Measured OOF,original_hyperparameters,US,811.2087533826854
+REAL-R058,Measured OOF,original_hyperparameters,US,809.2281224109842
+REAL-R059,Measured OOF,original_hyperparameters,US,796.0075221714959
+REAL-R120,Measured OOF,original_hyperparameters,US,484.9718070937458
+REAL-R121,Measured OOF,original_hyperparameters,US,479.78530917165295
+REAL-R122,Measured OOF,original_hyperparameters,US,467.39623972640936
+REAL-R123,Measured OOF,original_hyperparameters,US,466.04055607991626
+REAL-R124,Measured OOF,original_hyperparameters,US,467.2607166281063
+REAL-R125,Measured OOF,original_hyperparameters,US,475.5598949187098
+REAL-R126,Measured OOF,original_hyperparameters,US,476.94326974319335
+REAL-R127,Measured OOF,original_hyperparameters,US,476.8049784517011
+FUJIWARA1999-NO1,Measured OOF,reselected_once,US,1812.4600866421533
+FUJIWARA1999-NO2,Measured OOF,reselected_once,US,1944.6198890930507
+JPN1981-I-B6M2N,Measured OOF,reselected_once,US,732.2388494725858
+JPN1981-I-B6M4N,Measured OOF,reselected_once,US,747.051794186363
+JPN1981-I-B6R2N,Measured OOF,reselected_once,US,732.2388494725858
+JPN86-E-B0M,Measured OOF,reselected_once,US,441.119195172331
+JPN86-E-B10M,Measured OOF,reselected_once,US,597.1410208735726
+JPN86-E-B6M,Measured OOF,reselected_once,US,599.9728814107336
+JPN86-E-B8M,Measured OOF,reselected_once,US,599.3905916858436
+JPN86-I-B0M,Measured OOF,reselected_once,US,430.400011544161
+JPN86-I-B10M,Measured OOF,reselected_once,US,819.071626817526
+JPN86-I-B6M,Measured OOF,reselected_once,US,700.852512427587
+JPN86-I-B8M,Measured OOF,reselected_once,US,777.1008253427946
+MATSUURA2017-NO1,Measured OOF,reselected_once,US,766.1147321939766
+MATSUURA2017-NO2,Measured OOF,reselected_once,US,768.1809982914222
+MATSUURA2017-NO3,Measured OOF,reselected_once,US,775.5737744547573
+REAL-R017,Measured OOF,reselected_once,US,524.3405548520902
+REAL-R018,Measured OOF,reselected_once,US,524.3405548520902
+REAL-R019,Measured OOF,reselected_once,US,524.9866770647321
+REAL-R020,Measured OOF,reselected_once,US,655.9239716583528
+REAL-R021,Measured OOF,reselected_once,US,656.6053108118009
+REAL-R034,Measured OOF,reselected_once,US,1051.3897073042845
+REAL-R035,Measured OOF,reselected_once,US,1072.5644164635007
+REAL-R036,Measured OOF,reselected_once,US,1072.0200612391016
+REAL-R037,Measured OOF,reselected_once,US,1175.6818744186428
+REAL-R038,Measured OOF,reselected_once,US,1030.1919574739254
+REAL-R039,Measured OOF,reselected_once,US,417.1416262126072
+REAL-R040,Measured OOF,reselected_once,US,378.6135161115009
+REAL-R041,Measured OOF,reselected_once,US,579.7737125385806
+REAL-R042,Measured OOF,reselected_once,US,536.331843979308
+REAL-R051,Measured OOF,reselected_once,US,709.577535424455
+REAL-R052,Measured OOF,reselected_once,US,685.4000733829195
+REAL-R053,Measured OOF,reselected_once,US,653.8710659312349
+REAL-R054,Measured OOF,reselected_once,US,695.5538976925008
+REAL-R055,Measured OOF,reselected_once,US,663.992960771378
+REAL-R056,Measured OOF,reselected_once,US,687.6863642842861
+REAL-R057,Measured OOF,reselected_once,US,856.8853687999472
+REAL-R058,Measured OOF,reselected_once,US,854.6863721301723
+REAL-R059,Measured OOF,reselected_once,US,840.8960296197805
+REAL-R120,Measured OOF,reselected_once,US,514.5049330681728
+REAL-R121,Measured OOF,reselected_once,US,509.0025951441277
+REAL-R122,Measured OOF,reselected_once,US,495.4998501852905
+REAL-R123,Measured OOF,reselected_once,US,494.5412542632318
+REAL-R124,Measured OOF,reselected_once,US,495.40406433343213
+REAL-R125,Measured OOF,reselected_once,US,504.64274802311473
+REAL-R126,Measured OOF,reselected_once,US,505.62092421404174
+REAL-R127,Measured OOF,reselected_once,US,505.52318184151596
+FUJIWARA1999-NO1,Measured OOF,original_hyperparameters,DIRECT,1801.8156420703833
+FUJIWARA1999-NO2,Measured OOF,original_hyperparameters,DIRECT,2775.9966399177515
+JPN1981-I-B6M2N,Measured OOF,original_hyperparameters,DIRECT,532.3885794368784
+JPN1981-I-B6M4N,Measured OOF,original_hyperparameters,DIRECT,532.3885794368784
+JPN1981-I-B6R2N,Measured OOF,original_hyperparameters,DIRECT,532.3885794368784
+JPN86-E-B0M,Measured OOF,original_hyperparameters,DIRECT,315.17589547134656
+JPN86-E-B10M,Measured OOF,original_hyperparameters,DIRECT,531.8855828438554
+JPN86-E-B6M,Measured OOF,original_hyperparameters,DIRECT,479.3590515577974
+JPN86-E-B8M,Measured OOF,original_hyperparameters,DIRECT,507.36835010899983
+JPN86-I-B0M,Measured OOF,original_hyperparameters,DIRECT,372.8551729404109
+JPN86-I-B10M,Measured OOF,original_hyperparameters,DIRECT,628.8353960619247
+JPN86-I-B6M,Measured OOF,original_hyperparameters,DIRECT,566.4972347826135
+JPN86-I-B8M,Measured OOF,original_hyperparameters,DIRECT,599.514784578769
+MATSUURA2017-NO1,Measured OOF,original_hyperparameters,DIRECT,1146.1238784372524
+MATSUURA2017-NO2,Measured OOF,original_hyperparameters,DIRECT,1043.082500068314
+MATSUURA2017-NO3,Measured OOF,original_hyperparameters,DIRECT,1148.220157180896
+REAL-R017,Measured OOF,original_hyperparameters,DIRECT,533.0947172928328
+REAL-R018,Measured OOF,original_hyperparameters,DIRECT,533.0947172928328
+REAL-R019,Measured OOF,original_hyperparameters,DIRECT,533.9843793942783
+REAL-R020,Measured OOF,original_hyperparameters,DIRECT,626.2996443016108
+REAL-R021,Measured OOF,original_hyperparameters,DIRECT,627.3490806798774
+REAL-R034,Measured OOF,original_hyperparameters,DIRECT,667.9180100817885
+REAL-R035,Measured OOF,original_hyperparameters,DIRECT,675.5051567990562
+REAL-R036,Measured OOF,original_hyperparameters,DIRECT,675.1729623173043
+REAL-R037,Measured OOF,original_hyperparameters,DIRECT,744.0060500055778
+REAL-R038,Measured OOF,original_hyperparameters,DIRECT,645.6727627879811
+REAL-R039,Measured OOF,original_hyperparameters,DIRECT,505.4319191521603
+REAL-R040,Measured OOF,original_hyperparameters,DIRECT,494.7759639425798
+REAL-R041,Measured OOF,original_hyperparameters,DIRECT,466.5088806429455
+REAL-R042,Measured OOF,original_hyperparameters,DIRECT,692.6669762625896
+REAL-R051,Measured OOF,original_hyperparameters,DIRECT,558.5827266969876
+REAL-R052,Measured OOF,original_hyperparameters,DIRECT,544.9974614885377
+REAL-R053,Measured OOF,original_hyperparameters,DIRECT,517.9041518000331
+REAL-R054,Measured OOF,original_hyperparameters,DIRECT,546.6356514226214
+REAL-R055,Measured OOF,original_hyperparameters,DIRECT,527.2772377093311
+REAL-R056,Measured OOF,original_hyperparameters,DIRECT,545.0371245204062
+REAL-R057,Measured OOF,original_hyperparameters,DIRECT,472.00345444706716
+REAL-R058,Measured OOF,original_hyperparameters,DIRECT,476.10836052355637
+REAL-R059,Measured OOF,original_hyperparameters,DIRECT,468.33875935173876
+REAL-R120,Measured OOF,original_hyperparameters,DIRECT,379.21574777363827
+REAL-R121,Measured OOF,original_hyperparameters,DIRECT,373.39153660998215
+REAL-R122,Measured OOF,original_hyperparameters,DIRECT,358.510422782314
+REAL-R123,Measured OOF,original_hyperparameters,DIRECT,355.1297036145687
+REAL-R124,Measured OOF,original_hyperparameters,DIRECT,358.15046575750375
+REAL-R125,Measured OOF,original_hyperparameters,DIRECT,300.25164182047854
+REAL-R126,Measured OOF,original_hyperparameters,DIRECT,303.10993970521747
+REAL-R127,Measured OOF,original_hyperparameters,DIRECT,302.80560670636083
+FUJIWARA1999-NO1,Measured OOF,reselected_once,DIRECT,1800.6833615194719
+FUJIWARA1999-NO2,Measured OOF,reselected_once,DIRECT,2767.9634367022004
+JPN1981-I-B6M2N,Measured OOF,reselected_once,DIRECT,536.3913757877864
+JPN1981-I-B6M4N,Measured OOF,reselected_once,DIRECT,536.3913757877864
+JPN1981-I-B6R2N,Measured OOF,reselected_once,DIRECT,536.3913757877864
+JPN86-E-B0M,Measured OOF,reselected_once,DIRECT,317.09111281583694
+JPN86-E-B10M,Measured OOF,reselected_once,DIRECT,541.5350398136313
+JPN86-E-B6M,Measured OOF,reselected_once,DIRECT,482.3323422096977
+JPN86-E-B8M,Measured OOF,reselected_once,DIRECT,514.578671905853
+JPN86-I-B0M,Measured OOF,reselected_once,DIRECT,374.95024147469593
+JPN86-I-B10M,Measured OOF,reselected_once,DIRECT,640.3481073373968
+JPN86-I-B6M,Measured OOF,reselected_once,DIRECT,570.34278437068
+JPN86-I-B8M,Measured OOF,reselected_once,DIRECT,608.4730523522629
+MATSUURA2017-NO1,Measured OOF,reselected_once,DIRECT,1149.2677629459388
+MATSUURA2017-NO2,Measured OOF,reselected_once,DIRECT,1049.8770198578027
+MATSUURA2017-NO3,Measured OOF,reselected_once,DIRECT,1151.2416139153743
+REAL-R017,Measured OOF,reselected_once,DIRECT,533.9159010182758
+REAL-R018,Measured OOF,reselected_once,DIRECT,533.9159010182758
+REAL-R019,Measured OOF,reselected_once,DIRECT,534.8069335629374
+REAL-R020,Measured OOF,reselected_once,DIRECT,627.9082894466826
+REAL-R021,Measured OOF,reselected_once,DIRECT,628.9604212930853
+REAL-R034,Measured OOF,reselected_once,DIRECT,666.3773950845543
+REAL-R035,Measured OOF,reselected_once,DIRECT,674.1795291150436
+REAL-R036,Measured OOF,reselected_once,DIRECT,681.0118449358356
+REAL-R037,Measured OOF,reselected_once,DIRECT,750.6151977754682
+REAL-R038,Measured OOF,reselected_once,DIRECT,652.166176106589
+REAL-R039,Measured OOF,reselected_once,DIRECT,512.8618402739521
+REAL-R040,Measured OOF,reselected_once,DIRECT,503.3307903437907
+REAL-R041,Measured OOF,reselected_once,DIRECT,474.1991884140979
+REAL-R042,Measured OOF,reselected_once,DIRECT,705.1911967820339
+REAL-R051,Measured OOF,reselected_once,DIRECT,561.2780822097744
+REAL-R052,Measured OOF,reselected_once,DIRECT,548.1429408250297
+REAL-R053,Measured OOF,reselected_once,DIRECT,526.3053035545772
+REAL-R054,Measured OOF,reselected_once,DIRECT,549.4661147264221
+REAL-R055,Measured OOF,reselected_once,DIRECT,530.1430314783917
+REAL-R056,Measured OOF,reselected_once,DIRECT,554.2363739747445
+REAL-R057,Measured OOF,reselected_once,DIRECT,474.3239324465965
+REAL-R058,Measured OOF,reselected_once,DIRECT,478.88069128637227
+REAL-R059,Measured OOF,reselected_once,DIRECT,474.78060908598405
+REAL-R120,Measured OOF,reselected_once,DIRECT,382.3745766723938
+REAL-R121,Measured OOF,reselected_once,DIRECT,376.65246227320523
+REAL-R122,Measured OOF,reselected_once,DIRECT,361.8155893787888
+REAL-R123,Measured OOF,reselected_once,DIRECT,357.9574633400583
+REAL-R124,Measured OOF,reselected_once,DIRECT,365.2275795117927
+REAL-R125,Measured OOF,reselected_once,DIRECT,302.7205155137717
+REAL-R126,Measured OOF,reselected_once,DIRECT,305.98328839316287
+REAL-R127,Measured OOF,reselected_once,DIRECT,308.86876926106595
+SRC-I-P01-1000,"Engineering scale, final",original_hyperparameters,CN,6218.5280572595275
+SRC-I-P03-1000,"Engineering scale, final",original_hyperparameters,CN,13788.542093388125
+SRC-E-P03-1000,"Engineering scale, final",original_hyperparameters,CN,12577.124200595403
+RC-E-P02-1000,"Engineering scale, final",original_hyperparameters,CN,2921.1548307368826
+STEEL-I-P02-1000,"Engineering scale, final",original_hyperparameters,CN,6776.72727230034
+STEEL-E-P02-1000,"Engineering scale, final",original_hyperparameters,CN,6471.815275997661
+SRC-I-P01-1200,"Engineering scale, final",original_hyperparameters,CN,8954.680402453723
+SRC-I-P03-1200,"Engineering scale, final",original_hyperparameters,CN,19855.500614478875
+SRC-E-P03-1200,"Engineering scale, final",original_hyperparameters,CN,18111.058848857392
+RC-E-P02-1200,"Engineering scale, final",original_hyperparameters,CN,4206.462956261105
+STEEL-I-P02-1200,"Engineering scale, final",original_hyperparameters,CN,9758.487272112478
+STEEL-E-P02-1200,"Engineering scale, final",original_hyperparameters,CN,9319.413997436637
+SRC-I-P02-1000,"Engineering scale, final",original_hyperparameters,CN,12362.026993141484
+SRC-I-P02-1200,"Engineering scale, final",original_hyperparameters,CN,17801.31887012375
+SRC-E-P01-1000,"Engineering scale, final",original_hyperparameters,CN,8447.785107829639
+SRC-E-P01-1200,"Engineering scale, final",original_hyperparameters,CN,12164.810555274686
+SRC-E-P02-1000,"Engineering scale, final",original_hyperparameters,CN,8293.207479946852
+SRC-E-P02-1200,"Engineering scale, final",original_hyperparameters,CN,11942.218771123451
+RC-I-P01-1000,"Engineering scale, final",original_hyperparameters,CN,5388.760985353486
+RC-I-P01-1200,"Engineering scale, final",original_hyperparameters,CN,7759.8158189090245
+RC-I-P02-1000,"Engineering scale, final",original_hyperparameters,CN,7393.988285212347
+RC-I-P02-1200,"Engineering scale, final",original_hyperparameters,CN,10647.343130705767
+RC-I-P03-1000,"Engineering scale, final",original_hyperparameters,CN,7412.6351162366545
+RC-I-P03-1200,"Engineering scale, final",original_hyperparameters,CN,10674.194567380788
+RC-E-P01-1000,"Engineering scale, final",original_hyperparameters,CN,4514.0401365694415
+RC-E-P01-1200,"Engineering scale, final",original_hyperparameters,CN,6500.217796659988
+RC-E-P03-1000,"Engineering scale, final",original_hyperparameters,CN,3629.7386374602925
+RC-E-P03-1200,"Engineering scale, final",original_hyperparameters,CN,5226.823637942824
+STEEL-I-P03-1000,"Engineering scale, final",original_hyperparameters,CN,4891.1929348211725
+STEEL-I-P03-1200,"Engineering scale, final",original_hyperparameters,CN,7043.317826142492
+STEEL-I-P01-1000,"Engineering scale, final",original_hyperparameters,CN,9246.19457944402
+STEEL-I-P01-1200,"Engineering scale, final",original_hyperparameters,CN,13314.520194399396
+STEEL-E-P01-1000,"Engineering scale, final",original_hyperparameters,CN,3101.946646786843
+STEEL-E-P01-1200,"Engineering scale, final",original_hyperparameters,CN,4466.803171373056
+STEEL-E-P03-1000,"Engineering scale, final",original_hyperparameters,CN,6450.830003080164
+STEEL-E-P03-1200,"Engineering scale, final",original_hyperparameters,CN,9289.19520443544
+SRC-I-P01-1000,"Engineering scale, final",reselected_once,CN,6218.5280572595275
+SRC-I-P03-1000,"Engineering scale, final",reselected_once,CN,13788.542093388125
+SRC-E-P03-1000,"Engineering scale, final",reselected_once,CN,12577.124200595403
+RC-E-P02-1000,"Engineering scale, final",reselected_once,CN,2921.1548307368826
+STEEL-I-P02-1000,"Engineering scale, final",reselected_once,CN,6776.72727230034
+STEEL-E-P02-1000,"Engineering scale, final",reselected_once,CN,6471.815275997661
+SRC-I-P01-1200,"Engineering scale, final",reselected_once,CN,8954.680402453723
+SRC-I-P03-1200,"Engineering scale, final",reselected_once,CN,19855.500614478875
+SRC-E-P03-1200,"Engineering scale, final",reselected_once,CN,18111.058848857392
+RC-E-P02-1200,"Engineering scale, final",reselected_once,CN,4206.462956261105
+STEEL-I-P02-1200,"Engineering scale, final",reselected_once,CN,9758.487272112478
+STEEL-E-P02-1200,"Engineering scale, final",reselected_once,CN,9319.413997436637
+SRC-I-P02-1000,"Engineering scale, final",reselected_once,CN,12362.026993141484
+SRC-I-P02-1200,"Engineering scale, final",reselected_once,CN,17801.31887012375
+SRC-E-P01-1000,"Engineering scale, final",reselected_once,CN,8447.785107829639
+SRC-E-P01-1200,"Engineering scale, final",reselected_once,CN,12164.810555274686
+SRC-E-P02-1000,"Engineering scale, final",reselected_once,CN,8293.207479946852
+SRC-E-P02-1200,"Engineering scale, final",reselected_once,CN,11942.218771123451
+RC-I-P01-1000,"Engineering scale, final",reselected_once,CN,5388.760985353486
+RC-I-P01-1200,"Engineering scale, final",reselected_once,CN,7759.8158189090245
+RC-I-P02-1000,"Engineering scale, final",reselected_once,CN,7393.988285212347
+RC-I-P02-1200,"Engineering scale, final",reselected_once,CN,10647.343130705767
+RC-I-P03-1000,"Engineering scale, final",reselected_once,CN,7412.6351162366545
+RC-I-P03-1200,"Engineering scale, final",reselected_once,CN,10674.194567380788
+RC-E-P01-1000,"Engineering scale, final",reselected_once,CN,4514.0401365694415
+RC-E-P01-1200,"Engineering scale, final",reselected_once,CN,6500.217796659988
+RC-E-P03-1000,"Engineering scale, final",reselected_once,CN,3629.7386374602925
+RC-E-P03-1200,"Engineering scale, final",reselected_once,CN,5226.823637942824
+STEEL-I-P03-1000,"Engineering scale, final",reselected_once,CN,4891.1929348211725
+STEEL-I-P03-1200,"Engineering scale, final",reselected_once,CN,7043.317826142492
+STEEL-I-P01-1000,"Engineering scale, final",reselected_once,CN,9246.19457944402
+STEEL-I-P01-1200,"Engineering scale, final",reselected_once,CN,13314.520194399396
+STEEL-E-P01-1000,"Engineering scale, final",reselected_once,CN,3101.946646786843
+STEEL-E-P01-1200,"Engineering scale, final",reselected_once,CN,4466.803171373056
+STEEL-E-P03-1000,"Engineering scale, final",reselected_once,CN,6450.830003080164
+STEEL-E-P03-1200,"Engineering scale, final",reselected_once,CN,9289.19520443544
+SRC-I-P01-1000,"Engineering scale, final",original_hyperparameters,US,8751.047908301103
+SRC-I-P03-1000,"Engineering scale, final",original_hyperparameters,US,14492.000985535473
+SRC-E-P03-1000,"Engineering scale, final",original_hyperparameters,US,9433.54069799364
+RC-E-P02-1000,"Engineering scale, final",original_hyperparameters,US,6320.709146166031
+STEEL-I-P02-1000,"Engineering scale, final",original_hyperparameters,US,8758.765235204097
+STEEL-E-P02-1000,"Engineering scale, final",original_hyperparameters,US,7845.087382591904
+SRC-I-P01-1200,"Engineering scale, final",original_hyperparameters,US,12601.508987953597
+SRC-I-P03-1200,"Engineering scale, final",original_hyperparameters,US,20868.481419171094
+SRC-E-P03-1200,"Engineering scale, final",original_hyperparameters,US,13584.29860511085
+RC-E-P02-1200,"Engineering scale, final",original_hyperparameters,US,9101.821170479088
+STEEL-I-P02-1200,"Engineering scale, final",original_hyperparameters,US,12612.621938693906
+STEEL-E-P02-1200,"Engineering scale, final",original_hyperparameters,US,11296.925830932329
+SRC-I-P02-1000,"Engineering scale, final",original_hyperparameters,US,12919.767801637321
+SRC-I-P02-1200,"Engineering scale, final",original_hyperparameters,US,18604.46563435775
+SRC-E-P01-1000,"Engineering scale, final",original_hyperparameters,US,10634.495303362844
+SRC-E-P01-1200,"Engineering scale, final",original_hyperparameters,US,15313.673236842504
+SRC-E-P02-1000,"Engineering scale, final",original_hyperparameters,US,10288.898281165235
+SRC-E-P02-1200,"Engineering scale, final",original_hyperparameters,US,14816.013524877948
+RC-I-P01-1000,"Engineering scale, final",original_hyperparameters,US,7195.735572640186
+RC-I-P01-1200,"Engineering scale, final",original_hyperparameters,US,10361.859224601872
+RC-I-P02-1000,"Engineering scale, final",original_hyperparameters,US,10763.199849725348
+RC-I-P02-1200,"Engineering scale, final",original_hyperparameters,US,15499.007783604482
+RC-I-P03-1000,"Engineering scale, final",original_hyperparameters,US,10809.441547438217
+RC-I-P03-1200,"Engineering scale, final",original_hyperparameters,US,15565.59582831104
+RC-E-P01-1000,"Engineering scale, final",original_hyperparameters,US,8897.794187731746
+RC-E-P01-1200,"Engineering scale, final",original_hyperparameters,US,12812.823630333723
+RC-E-P03-1000,"Engineering scale, final",original_hyperparameters,US,7916.980720259889
+RC-E-P03-1200,"Engineering scale, final",original_hyperparameters,US,11400.452237174246
+STEEL-I-P03-1000,"Engineering scale, final",original_hyperparameters,US,7443.392599787747
+STEEL-I-P03-1200,"Engineering scale, final",original_hyperparameters,US,10718.485343694341
+STEEL-I-P01-1000,"Engineering scale, final",original_hyperparameters,US,8983.346529423909
+STEEL-I-P01-1200,"Engineering scale, final",original_hyperparameters,US,12936.019002370436
+STEEL-E-P01-1000,"Engineering scale, final",original_hyperparameters,US,4792.738887043397
+STEEL-E-P01-1200,"Engineering scale, final",original_hyperparameters,US,6901.543997342483
+STEEL-E-P03-1000,"Engineering scale, final",original_hyperparameters,US,7840.571169557908
+STEEL-E-P03-1200,"Engineering scale, final",original_hyperparameters,US,11290.422484163375
+SRC-I-P01-1000,"Engineering scale, final",reselected_once,US,8751.047908301103
+SRC-I-P03-1000,"Engineering scale, final",reselected_once,US,14492.000985535473
+SRC-E-P03-1000,"Engineering scale, final",reselected_once,US,9433.54069799364
+RC-E-P02-1000,"Engineering scale, final",reselected_once,US,6320.709146166031
+STEEL-I-P02-1000,"Engineering scale, final",reselected_once,US,8758.765235204097
+STEEL-E-P02-1000,"Engineering scale, final",reselected_once,US,7845.087382591904
+SRC-I-P01-1200,"Engineering scale, final",reselected_once,US,12601.508987953597
+SRC-I-P03-1200,"Engineering scale, final",reselected_once,US,20868.481419171094
+SRC-E-P03-1200,"Engineering scale, final",reselected_once,US,13584.29860511085
+RC-E-P02-1200,"Engineering scale, final",reselected_once,US,9101.821170479088
+STEEL-I-P02-1200,"Engineering scale, final",reselected_once,US,12612.621938693906
+STEEL-E-P02-1200,"Engineering scale, final",reselected_once,US,11296.925830932329
+SRC-I-P02-1000,"Engineering scale, final",reselected_once,US,12919.767801637321
+SRC-I-P02-1200,"Engineering scale, final",reselected_once,US,18604.46563435775
+SRC-E-P01-1000,"Engineering scale, final",reselected_once,US,10634.495303362844
+SRC-E-P01-1200,"Engineering scale, final",reselected_once,US,15313.673236842504
+SRC-E-P02-1000,"Engineering scale, final",reselected_once,US,10288.898281165235
+SRC-E-P02-1200,"Engineering scale, final",reselected_once,US,14816.013524877948
+RC-I-P01-1000,"Engineering scale, final",reselected_once,US,7195.735572640186
+RC-I-P01-1200,"Engineering scale, final",reselected_once,US,10361.859224601872
+RC-I-P02-1000,"Engineering scale, final",reselected_once,US,10763.199849725348
+RC-I-P02-1200,"Engineering scale, final",reselected_once,US,15499.007783604482
+RC-I-P03-1000,"Engineering scale, final",reselected_once,US,10809.441547438217
+RC-I-P03-1200,"Engineering scale, final",reselected_once,US,15565.59582831104
+RC-E-P01-1000,"Engineering scale, final",reselected_once,US,8897.794187731746
+RC-E-P01-1200,"Engineering scale, final",reselected_once,US,12812.823630333723
+RC-E-P03-1000,"Engineering scale, final",reselected_once,US,7916.980720259889
+RC-E-P03-1200,"Engineering scale, final",reselected_once,US,11400.452237174246
+STEEL-I-P03-1000,"Engineering scale, final",reselected_once,US,7443.392599787747
+STEEL-I-P03-1200,"Engineering scale, final",reselected_once,US,10718.485343694341
+STEEL-I-P01-1000,"Engineering scale, final",reselected_once,US,8983.346529423909
+STEEL-I-P01-1200,"Engineering scale, final",reselected_once,US,12936.019002370436
+STEEL-E-P01-1000,"Engineering scale, final",reselected_once,US,4792.738887043397
+STEEL-E-P01-1200,"Engineering scale, final",reselected_once,US,6901.543997342483
+STEEL-E-P03-1000,"Engineering scale, final",reselected_once,US,7840.571169557908
+STEEL-E-P03-1200,"Engineering scale, final",reselected_once,US,11290.422484163375
+SRC-I-P01-1000,"Engineering scale, final",original_hyperparameters,DIRECT,4393.882554506863
+SRC-I-P03-1000,"Engineering scale, final",original_hyperparameters,DIRECT,8596.967245519829
+SRC-E-P03-1000,"Engineering scale, final",original_hyperparameters,DIRECT,10261.211941417858
+RC-E-P02-1000,"Engineering scale, final",original_hyperparameters,DIRECT,4982.845186569174
+STEEL-I-P02-1000,"Engineering scale, final",original_hyperparameters,DIRECT,6990.526848089522
+STEEL-E-P02-1000,"Engineering scale, final",original_hyperparameters,DIRECT,6009.398386705145
+SRC-I-P01-1200,"Engineering scale, final",original_hyperparameters,DIRECT,6292.904655390116
+SRC-I-P03-1200,"Engineering scale, final",original_hyperparameters,DIRECT,11939.799579578912
+SRC-E-P03-1200,"Engineering scale, final",original_hyperparameters,DIRECT,14253.110550410802
+RC-E-P02-1200,"Engineering scale, final",original_hyperparameters,DIRECT,6918.423974235483
+STEEL-I-P02-1200,"Engineering scale, final",original_hyperparameters,DIRECT,9716.507600574363
+STEEL-E-P02-1200,"Engineering scale, final",original_hyperparameters,DIRECT,8343.037436441758
+SRC-I-P02-1000,"Engineering scale, final",original_hyperparameters,DIRECT,10708.999637160012
+SRC-I-P02-1200,"Engineering scale, final",original_hyperparameters,DIRECT,14982.542081112908
+SRC-E-P01-1000,"Engineering scale, final",original_hyperparameters,DIRECT,8474.578982855686
+SRC-E-P01-1200,"Engineering scale, final",original_hyperparameters,DIRECT,11769.756074110284
+SRC-E-P02-1000,"Engineering scale, final",original_hyperparameters,DIRECT,8350.538427470694
+SRC-E-P02-1200,"Engineering scale, final",original_hyperparameters,DIRECT,11597.484733772062
+RC-I-P01-1000,"Engineering scale, final",original_hyperparameters,DIRECT,5615.294164516472
+RC-I-P01-1200,"Engineering scale, final",original_hyperparameters,DIRECT,7795.428302828858
+RC-I-P02-1000,"Engineering scale, final",original_hyperparameters,DIRECT,8763.325794851084
+RC-I-P02-1200,"Engineering scale, final",original_hyperparameters,DIRECT,12172.895198055245
+RC-I-P03-1000,"Engineering scale, final",original_hyperparameters,DIRECT,8728.709932934711
+RC-I-P03-1200,"Engineering scale, final",original_hyperparameters,DIRECT,12124.811254908234
+RC-E-P01-1000,"Engineering scale, final",original_hyperparameters,DIRECT,6952.874938232401
+RC-E-P01-1200,"Engineering scale, final",original_hyperparameters,DIRECT,9656.366670526279
+RC-E-P03-1000,"Engineering scale, final",original_hyperparameters,DIRECT,4980.434802844258
+RC-E-P03-1200,"Engineering scale, final",original_hyperparameters,DIRECT,6915.732510149562
+STEEL-I-P03-1000,"Engineering scale, final",original_hyperparameters,DIRECT,4306.036420062818
+STEEL-I-P03-1200,"Engineering scale, final",original_hyperparameters,DIRECT,5982.8501070153225
+STEEL-I-P01-1000,"Engineering scale, final",original_hyperparameters,DIRECT,7662.446031166612
+STEEL-I-P01-1200,"Engineering scale, final",original_hyperparameters,DIRECT,10638.37803376578
+STEEL-E-P01-1000,"Engineering scale, final",original_hyperparameters,DIRECT,3286.37990801611
+STEEL-E-P01-1200,"Engineering scale, final",original_hyperparameters,DIRECT,4586.823621422381
+STEEL-E-P03-1000,"Engineering scale, final",original_hyperparameters,DIRECT,5948.073524020699
+STEEL-E-P03-1200,"Engineering scale, final",original_hyperparameters,DIRECT,8257.898194168705
+SRC-I-P01-1000,"Engineering scale, final",reselected_once,DIRECT,4393.882554506863
+SRC-I-P03-1000,"Engineering scale, final",reselected_once,DIRECT,8596.967245519829
+SRC-E-P03-1000,"Engineering scale, final",reselected_once,DIRECT,10261.211941417858
+RC-E-P02-1000,"Engineering scale, final",reselected_once,DIRECT,4982.845186569174
+STEEL-I-P02-1000,"Engineering scale, final",reselected_once,DIRECT,6990.526848089522
+STEEL-E-P02-1000,"Engineering scale, final",reselected_once,DIRECT,6009.398386705145
+SRC-I-P01-1200,"Engineering scale, final",reselected_once,DIRECT,6292.904655390116
+SRC-I-P03-1200,"Engineering scale, final",reselected_once,DIRECT,11939.799579578912
+SRC-E-P03-1200,"Engineering scale, final",reselected_once,DIRECT,14253.110550410802
+RC-E-P02-1200,"Engineering scale, final",reselected_once,DIRECT,6918.423974235483
+STEEL-I-P02-1200,"Engineering scale, final",reselected_once,DIRECT,9716.507600574363
+STEEL-E-P02-1200,"Engineering scale, final",reselected_once,DIRECT,8343.037436441758
+SRC-I-P02-1000,"Engineering scale, final",reselected_once,DIRECT,10708.999637160012
+SRC-I-P02-1200,"Engineering scale, final",reselected_once,DIRECT,14982.542081112908
+SRC-E-P01-1000,"Engineering scale, final",reselected_once,DIRECT,8474.578982855686
+SRC-E-P01-1200,"Engineering scale, final",reselected_once,DIRECT,11769.756074110284
+SRC-E-P02-1000,"Engineering scale, final",reselected_once,DIRECT,8350.538427470694
+SRC-E-P02-1200,"Engineering scale, final",reselected_once,DIRECT,11597.484733772062
+RC-I-P01-1000,"Engineering scale, final",reselected_once,DIRECT,5615.294164516472
+RC-I-P01-1200,"Engineering scale, final",reselected_once,DIRECT,7795.428302828858
+RC-I-P02-1000,"Engineering scale, final",reselected_once,DIRECT,8763.325794851084
+RC-I-P02-1200,"Engineering scale, final",reselected_once,DIRECT,12172.895198055245
+RC-I-P03-1000,"Engineering scale, final",reselected_once,DIRECT,8728.709932934711
+RC-I-P03-1200,"Engineering scale, final",reselected_once,DIRECT,12124.811254908234
+RC-E-P01-1000,"Engineering scale, final",reselected_once,DIRECT,6952.874938232401
+RC-E-P01-1200,"Engineering scale, final",reselected_once,DIRECT,9656.366670526279
+RC-E-P03-1000,"Engineering scale, final",reselected_once,DIRECT,4980.434802844258
+RC-E-P03-1200,"Engineering scale, final",reselected_once,DIRECT,6915.732510149562
+STEEL-I-P03-1000,"Engineering scale, final",reselected_once,DIRECT,4306.036420062818
+STEEL-I-P03-1200,"Engineering scale, final",reselected_once,DIRECT,5982.8501070153225
+STEEL-I-P01-1000,"Engineering scale, final",reselected_once,DIRECT,7662.446031166612
+STEEL-I-P01-1200,"Engineering scale, final",reselected_once,DIRECT,10638.37803376578
+STEEL-E-P01-1000,"Engineering scale, final",reselected_once,DIRECT,3286.37990801611
+STEEL-E-P01-1200,"Engineering scale, final",reselected_once,DIRECT,4586.823621422381
+STEEL-E-P03-1000,"Engineering scale, final",reselected_once,DIRECT,5948.073524020699
+STEEL-E-P03-1200,"Engineering scale, final",reselected_once,DIRECT,8257.898194168705
+SRC-E-P03-1000,"Engineering scale, parent-held",original_hyperparameters,CN,10591.585267531416
+SRC-E-P03-1200,"Engineering scale, parent-held",original_hyperparameters,CN,15251.882785245249
+RC-I-P02-1000,"Engineering scale, parent-held",original_hyperparameters,CN,5954.145807000255
+RC-I-P02-1200,"Engineering scale, parent-held",original_hyperparameters,CN,8573.969962080371
+RC-I-P03-1000,"Engineering scale, parent-held",original_hyperparameters,CN,5992.7218994275845
+RC-I-P03-1200,"Engineering scale, parent-held",original_hyperparameters,CN,8629.519535175727
+STEEL-I-P01-1000,"Engineering scale, parent-held",original_hyperparameters,CN,9028.116512468336
+STEEL-I-P01-1200,"Engineering scale, parent-held",original_hyperparameters,CN,13000.487777954411
+STEEL-E-P01-1000,"Engineering scale, parent-held",original_hyperparameters,CN,3523.9068758504695
+STEEL-E-P01-1200,"Engineering scale, parent-held",original_hyperparameters,CN,5074.42590122467
+SRC-E-P03-1000,"Engineering scale, parent-held",reselected_once,CN,10591.585267531416
+SRC-E-P03-1200,"Engineering scale, parent-held",reselected_once,CN,15251.882785245249
+RC-I-P02-1000,"Engineering scale, parent-held",reselected_once,CN,5954.145807000255
+RC-I-P02-1200,"Engineering scale, parent-held",reselected_once,CN,8573.969962080371
+RC-I-P03-1000,"Engineering scale, parent-held",reselected_once,CN,5992.7218994275845
+RC-I-P03-1200,"Engineering scale, parent-held",reselected_once,CN,8629.519535175727
+STEEL-I-P01-1000,"Engineering scale, parent-held",reselected_once,CN,9028.116512468336
+STEEL-I-P01-1200,"Engineering scale, parent-held",reselected_once,CN,13000.487777954411
+STEEL-E-P01-1000,"Engineering scale, parent-held",reselected_once,CN,3523.9068758504695
+STEEL-E-P01-1200,"Engineering scale, parent-held",reselected_once,CN,5074.42590122467
+SRC-E-P03-1000,"Engineering scale, parent-held",original_hyperparameters,US,4216.091571112314
+SRC-E-P03-1200,"Engineering scale, parent-held",original_hyperparameters,US,6071.171862401737
+RC-I-P02-1000,"Engineering scale, parent-held",original_hyperparameters,US,11041.00340394929
+RC-I-P02-1200,"Engineering scale, parent-held",original_hyperparameters,US,15899.044901686957
+RC-I-P03-1000,"Engineering scale, parent-held",original_hyperparameters,US,11095.273161344763
+RC-I-P03-1200,"Engineering scale, parent-held",original_hyperparameters,US,15977.193352336439
+STEEL-I-P01-1000,"Engineering scale, parent-held",original_hyperparameters,US,9679.063747658158
+STEEL-I-P01-1200,"Engineering scale, parent-held",original_hyperparameters,US,13937.85179662773
+STEEL-E-P01-1000,"Engineering scale, parent-held",original_hyperparameters,US,5960.260484313064
+STEEL-E-P01-1200,"Engineering scale, parent-held",original_hyperparameters,US,8582.775097410817
+SRC-E-P03-1000,"Engineering scale, parent-held",reselected_once,US,4227.562466840353
+SRC-E-P03-1200,"Engineering scale, parent-held",reselected_once,US,6087.689952250112
+RC-I-P02-1000,"Engineering scale, parent-held",reselected_once,US,11127.627848360284
+RC-I-P02-1200,"Engineering scale, parent-held",reselected_once,US,16023.784101638788
+RC-I-P03-1000,"Engineering scale, parent-held",reselected_once,US,11188.746397701763
+RC-I-P03-1200,"Engineering scale, parent-held",reselected_once,US,16111.79481269052
+STEEL-I-P01-1000,"Engineering scale, parent-held",reselected_once,US,9843.220184486143
+STEEL-I-P01-1200,"Engineering scale, parent-held",reselected_once,US,14174.237065660027
+STEEL-E-P01-1000,"Engineering scale, parent-held",reselected_once,US,6099.759030336592
+STEEL-E-P01-1200,"Engineering scale, parent-held",reselected_once,US,8783.653003684698
+SRC-E-P03-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,14933.046269912706
+SRC-E-P03-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,21016.62705954076
+RC-I-P02-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,6574.414867593521
+RC-I-P02-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,9255.000035829715
+RC-I-P03-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,6686.132971058307
+RC-I-P03-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,9412.268944529993
+STEEL-I-P01-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,5424.316874471425
+STEEL-I-P01-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,7632.267791512759
+STEEL-E-P01-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,9716.210586109006
+STEEL-E-P01-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,14200.263088104482
+SRC-E-P03-1000,"Engineering scale, parent-held",reselected_once,DIRECT,9154.41913027019
+SRC-E-P03-1200,"Engineering scale, parent-held",reselected_once,DIRECT,12295.343097073095
+RC-I-P02-1000,"Engineering scale, parent-held",reselected_once,DIRECT,5561.476663964623
+RC-I-P02-1200,"Engineering scale, parent-held",reselected_once,DIRECT,7470.042871277243
+RC-I-P03-1000,"Engineering scale, parent-held",reselected_once,DIRECT,5543.435441463211
+RC-I-P03-1200,"Engineering scale, parent-held",reselected_once,DIRECT,7445.810331310108
+STEEL-I-P01-1000,"Engineering scale, parent-held",reselected_once,DIRECT,5140.505698636704
+STEEL-I-P01-1200,"Engineering scale, parent-held",reselected_once,DIRECT,6901.112523878352
+STEEL-E-P01-1000,"Engineering scale, parent-held",reselected_once,DIRECT,5006.610110505292
+STEEL-E-P01-1200,"Engineering scale, parent-held",reselected_once,DIRECT,6809.738306094636
+SRC-I-P01-1000,"Engineering scale, parent-held",original_hyperparameters,CN,6884.883047183622
+SRC-I-P03-1000,"Engineering scale, parent-held",original_hyperparameters,CN,15420.196156513864
+SRC-I-P01-1200,"Engineering scale, parent-held",original_hyperparameters,CN,9914.231587944421
+SRC-I-P03-1200,"Engineering scale, parent-held",original_hyperparameters,CN,22205.08246537994
+STEEL-I-P03-1000,"Engineering scale, parent-held",original_hyperparameters,CN,9676.13013436968
+STEEL-I-P03-1200,"Engineering scale, parent-held",original_hyperparameters,CN,13933.627393492347
+SRC-I-P01-1000,"Engineering scale, parent-held",reselected_once,CN,6884.883047183622
+SRC-I-P03-1000,"Engineering scale, parent-held",reselected_once,CN,15420.196156513864
+SRC-I-P01-1200,"Engineering scale, parent-held",reselected_once,CN,9914.231587944421
+SRC-I-P03-1200,"Engineering scale, parent-held",reselected_once,CN,22205.08246537994
+STEEL-I-P03-1000,"Engineering scale, parent-held",reselected_once,CN,9676.13013436968
+STEEL-I-P03-1200,"Engineering scale, parent-held",reselected_once,CN,13933.627393492347
+SRC-I-P01-1000,"Engineering scale, parent-held",original_hyperparameters,US,8016.274277014546
+SRC-I-P03-1000,"Engineering scale, parent-held",original_hyperparameters,US,13885.264892493513
+SRC-I-P01-1200,"Engineering scale, parent-held",original_hyperparameters,US,11543.434958900933
+SRC-I-P03-1200,"Engineering scale, parent-held",original_hyperparameters,US,19994.78144519067
+STEEL-I-P03-1000,"Engineering scale, parent-held",original_hyperparameters,US,9392.779680057474
+STEEL-I-P03-1200,"Engineering scale, parent-held",original_hyperparameters,US,13525.602739282771
+SRC-I-P01-1000,"Engineering scale, parent-held",reselected_once,US,8479.990686233816
+SRC-I-P03-1000,"Engineering scale, parent-held",reselected_once,US,15374.083457719118
+SRC-I-P01-1200,"Engineering scale, parent-held",reselected_once,US,12211.186588176679
+SRC-I-P03-1200,"Engineering scale, parent-held",reselected_once,US,22138.68017911554
+STEEL-I-P03-1000,"Engineering scale, parent-held",reselected_once,US,10497.992826237298
+STEEL-I-P03-1200,"Engineering scale, parent-held",reselected_once,US,15117.109669781717
+SRC-I-P01-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,3277.636273340237
+SRC-I-P03-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,11388.529488515049
+SRC-I-P01-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,4640.152435349409
+SRC-I-P03-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,16120.54283864406
+STEEL-I-P03-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,6188.580482565556
+STEEL-I-P03-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,8758.48604467221
+SRC-I-P01-1000,"Engineering scale, parent-held",reselected_once,DIRECT,4446.442319306077
+SRC-I-P03-1000,"Engineering scale, parent-held",reselected_once,DIRECT,8826.538643989026
+SRC-I-P01-1200,"Engineering scale, parent-held",reselected_once,DIRECT,6324.5229257853525
+SRC-I-P03-1200,"Engineering scale, parent-held",reselected_once,DIRECT,12227.344530165097
+STEEL-I-P03-1000,"Engineering scale, parent-held",reselected_once,DIRECT,6168.105194041906
+STEEL-I-P03-1200,"Engineering scale, parent-held",reselected_once,DIRECT,8643.621174763324
+RC-E-P02-1000,"Engineering scale, parent-held",original_hyperparameters,CN,2620.1844203029573
+STEEL-I-P02-1000,"Engineering scale, parent-held",original_hyperparameters,CN,6451.228110149877
+RC-E-P02-1200,"Engineering scale, parent-held",original_hyperparameters,CN,3773.06556523626
+STEEL-I-P02-1200,"Engineering scale, parent-held",original_hyperparameters,CN,9289.768478615812
+SRC-I-P02-1000,"Engineering scale, parent-held",original_hyperparameters,CN,11310.034084906421
+SRC-I-P02-1200,"Engineering scale, parent-held",original_hyperparameters,CN,16286.449082265255
+RC-E-P03-1000,"Engineering scale, parent-held",original_hyperparameters,CN,3256.96835457721
+RC-E-P03-1200,"Engineering scale, parent-held",original_hyperparameters,CN,4690.034430591177
+RC-E-P02-1000,"Engineering scale, parent-held",reselected_once,CN,2620.1844203029573
+STEEL-I-P02-1000,"Engineering scale, parent-held",reselected_once,CN,6451.228110149877
+RC-E-P02-1200,"Engineering scale, parent-held",reselected_once,CN,3773.06556523626
+STEEL-I-P02-1200,"Engineering scale, parent-held",reselected_once,CN,9289.768478615812
+SRC-I-P02-1000,"Engineering scale, parent-held",reselected_once,CN,11310.034084906421
+SRC-I-P02-1200,"Engineering scale, parent-held",reselected_once,CN,16286.449082265255
+RC-E-P03-1000,"Engineering scale, parent-held",reselected_once,CN,3256.96835457721
+RC-E-P03-1200,"Engineering scale, parent-held",reselected_once,CN,4690.034430591177
+RC-E-P02-1000,"Engineering scale, parent-held",original_hyperparameters,US,4844.903677594168
+STEEL-I-P02-1000,"Engineering scale, parent-held",original_hyperparameters,US,7119.100353625349
+RC-E-P02-1200,"Engineering scale, parent-held",original_hyperparameters,US,6976.661295735593
+STEEL-I-P02-1200,"Engineering scale, parent-held",original_hyperparameters,US,10251.50450922051
+SRC-I-P02-1000,"Engineering scale, parent-held",original_hyperparameters,US,10283.618084816373
+SRC-I-P02-1200,"Engineering scale, parent-held",original_hyperparameters,US,14808.410042135585
+RC-E-P03-1000,"Engineering scale, parent-held",original_hyperparameters,US,4898.879848513713
+RC-E-P03-1200,"Engineering scale, parent-held",original_hyperparameters,US,7054.386981859751
+RC-E-P02-1000,"Engineering scale, parent-held",reselected_once,US,4973.714693245209
+STEEL-I-P02-1000,"Engineering scale, parent-held",reselected_once,US,8078.416533860688
+RC-E-P02-1200,"Engineering scale, parent-held",reselected_once,US,7162.149158273092
+STEEL-I-P02-1200,"Engineering scale, parent-held",reselected_once,US,11632.919808759398
+SRC-I-P02-1000,"Engineering scale, parent-held",reselected_once,US,11512.163411889353
+SRC-I-P02-1200,"Engineering scale, parent-held",reselected_once,US,16577.515313120675
+RC-E-P03-1000,"Engineering scale, parent-held",reselected_once,US,4919.798912506547
+RC-E-P03-1200,"Engineering scale, parent-held",reselected_once,US,7084.510434009431
+RC-E-P02-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,4280.803710180175
+STEEL-I-P02-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,6269.006211670655
+RC-E-P02-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,6144.5982250722545
+STEEL-I-P02-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,8994.08695930443
+SRC-I-P02-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,7797.601977144029
+SRC-I-P02-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,11196.374407056557
+RC-E-P03-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,4523.005869496432
+RC-E-P03-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,6493.454271889497
+RC-E-P02-1000,"Engineering scale, parent-held",reselected_once,DIRECT,4280.803710180175
+STEEL-I-P02-1000,"Engineering scale, parent-held",reselected_once,DIRECT,6269.006211670655
+RC-E-P02-1200,"Engineering scale, parent-held",reselected_once,DIRECT,6144.5982250722545
+STEEL-I-P02-1200,"Engineering scale, parent-held",reselected_once,DIRECT,8994.08695930443
+SRC-I-P02-1000,"Engineering scale, parent-held",reselected_once,DIRECT,7797.601977144029
+SRC-I-P02-1200,"Engineering scale, parent-held",reselected_once,DIRECT,11196.374407056557
+RC-E-P03-1000,"Engineering scale, parent-held",reselected_once,DIRECT,4523.005869496432
+RC-E-P03-1200,"Engineering scale, parent-held",reselected_once,DIRECT,6493.454271889497
+STEEL-E-P02-1000,"Engineering scale, parent-held",original_hyperparameters,CN,8362.757373774291
+STEEL-E-P02-1200,"Engineering scale, parent-held",original_hyperparameters,CN,12042.370618234985
+SRC-E-P01-1000,"Engineering scale, parent-held",original_hyperparameters,CN,7362.585894380702
+SRC-E-P01-1200,"Engineering scale, parent-held",original_hyperparameters,CN,10602.123687908217
+SRC-E-P02-1000,"Engineering scale, parent-held",original_hyperparameters,CN,7335.804427311729
+SRC-E-P02-1200,"Engineering scale, parent-held",original_hyperparameters,CN,10563.558375328896
+RC-I-P01-1000,"Engineering scale, parent-held",original_hyperparameters,CN,7473.679818048296
+RC-I-P01-1200,"Engineering scale, parent-held",original_hyperparameters,CN,10762.09893798955
+RC-E-P01-1000,"Engineering scale, parent-held",original_hyperparameters,CN,4526.42761401927
+RC-E-P01-1200,"Engineering scale, parent-held",original_hyperparameters,CN,6518.055764187752
+STEEL-E-P03-1000,"Engineering scale, parent-held",original_hyperparameters,CN,8386.59355281556
+STEEL-E-P03-1200,"Engineering scale, parent-held",original_hyperparameters,CN,12076.694716054413
+STEEL-E-P02-1000,"Engineering scale, parent-held",reselected_once,CN,8362.757373774291
+STEEL-E-P02-1200,"Engineering scale, parent-held",reselected_once,CN,12042.370618234985
+SRC-E-P01-1000,"Engineering scale, parent-held",reselected_once,CN,7362.585894380702
+SRC-E-P01-1200,"Engineering scale, parent-held",reselected_once,CN,10602.123687908217
+SRC-E-P02-1000,"Engineering scale, parent-held",reselected_once,CN,7335.804427311729
+SRC-E-P02-1200,"Engineering scale, parent-held",reselected_once,CN,10563.558375328896
+RC-I-P01-1000,"Engineering scale, parent-held",reselected_once,CN,7473.679818048296
+RC-I-P01-1200,"Engineering scale, parent-held",reselected_once,CN,10762.09893798955
+RC-E-P01-1000,"Engineering scale, parent-held",reselected_once,CN,4526.42761401927
+RC-E-P01-1200,"Engineering scale, parent-held",reselected_once,CN,6518.055764187752
+STEEL-E-P03-1000,"Engineering scale, parent-held",reselected_once,CN,8386.59355281556
+STEEL-E-P03-1200,"Engineering scale, parent-held",reselected_once,CN,12076.694716054413
+STEEL-E-P02-1000,"Engineering scale, parent-held",original_hyperparameters,US,6976.327274297848
+STEEL-E-P02-1200,"Engineering scale, parent-held",original_hyperparameters,US,10045.911274988888
+SRC-E-P01-1000,"Engineering scale, parent-held",original_hyperparameters,US,10518.120915843365
+SRC-E-P01-1200,"Engineering scale, parent-held",original_hyperparameters,US,15146.094118814453
+SRC-E-P02-1000,"Engineering scale, parent-held",original_hyperparameters,US,10131.015098235854
+SRC-E-P02-1200,"Engineering scale, parent-held",original_hyperparameters,US,14588.661741459611
+RC-I-P01-1000,"Engineering scale, parent-held",original_hyperparameters,US,7080.116494907092
+RC-I-P01-1200,"Engineering scale, parent-held",original_hyperparameters,US,10195.367752666218
+RC-E-P01-1000,"Engineering scale, parent-held",original_hyperparameters,US,12702.918414707296
+RC-E-P01-1200,"Engineering scale, parent-held",original_hyperparameters,US,18292.202517178514
+STEEL-E-P03-1000,"Engineering scale, parent-held",original_hyperparameters,US,6979.693069917228
+STEEL-E-P03-1200,"Engineering scale, parent-held",original_hyperparameters,US,10050.758020680796
+STEEL-E-P02-1000,"Engineering scale, parent-held",reselected_once,US,7423.6283290041465
+STEEL-E-P02-1200,"Engineering scale, parent-held",reselected_once,US,10690.024793765959
+SRC-E-P01-1000,"Engineering scale, parent-held",reselected_once,US,11191.910012608329
+SRC-E-P01-1200,"Engineering scale, parent-held",reselected_once,US,16116.350418156002
+SRC-E-P02-1000,"Engineering scale, parent-held",reselected_once,US,10794.122307630974
+SRC-E-P02-1200,"Engineering scale, parent-held",reselected_once,US,15543.536122988584
+RC-I-P01-1000,"Engineering scale, parent-held",reselected_once,US,7413.709466190166
+RC-I-P01-1200,"Engineering scale, parent-held",reselected_once,US,10675.741631313844
+RC-E-P01-1000,"Engineering scale, parent-held",reselected_once,US,13502.114959129989
+RC-E-P01-1200,"Engineering scale, parent-held",reselected_once,US,19443.045541147192
+STEEL-E-P03-1000,"Engineering scale, parent-held",reselected_once,US,7426.015870566941
+STEEL-E-P03-1200,"Engineering scale, parent-held",reselected_once,US,10693.462853616382
+STEEL-E-P02-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,4420.076113895723
+STEEL-E-P02-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,6313.949132538203
+SRC-E-P01-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,8808.199314514526
+SRC-E-P01-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,12579.761401806225
+SRC-E-P02-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,8576.865285214788
+SRC-E-P02-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,12249.3730001821
+RC-I-P01-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,8454.934038063599
+RC-I-P01-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,12068.732778761303
+RC-E-P01-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,7500.1811377206495
+RC-E-P01-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,10711.666007305119
+STEEL-E-P03-1000,"Engineering scale, parent-held",original_hyperparameters,DIRECT,4408.903222863344
+STEEL-E-P03-1200,"Engineering scale, parent-held",original_hyperparameters,DIRECT,6297.988985286438
+STEEL-E-P02-1000,"Engineering scale, parent-held",reselected_once,DIRECT,4384.444036306179
+STEEL-E-P02-1200,"Engineering scale, parent-held",reselected_once,DIRECT,6262.251295349119
+SRC-E-P01-1000,"Engineering scale, parent-held",reselected_once,DIRECT,8741.57954598167
+SRC-E-P01-1200,"Engineering scale, parent-held",reselected_once,DIRECT,12484.615871731094
+SRC-E-P02-1000,"Engineering scale, parent-held",reselected_once,DIRECT,8519.655395812928
+SRC-E-P02-1200,"Engineering scale, parent-held",reselected_once,DIRECT,12167.666543186608
+RC-I-P01-1000,"Engineering scale, parent-held",reselected_once,DIRECT,8373.266172510148
+RC-I-P01-1200,"Engineering scale, parent-held",reselected_once,DIRECT,11952.158522647755
+RC-E-P01-1000,"Engineering scale, parent-held",reselected_once,DIRECT,7443.128719906084
+RC-E-P01-1200,"Engineering scale, parent-held",reselected_once,DIRECT,10630.184449284432
+STEEL-E-P03-1000,"Engineering scale, parent-held",reselected_once,DIRECT,4371.808024501047
+STEEL-E-P03-1200,"Engineering scale, parent-held",reselected_once,DIRECT,6244.203424139122

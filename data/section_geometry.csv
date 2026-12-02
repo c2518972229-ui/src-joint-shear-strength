@@ -1,0 +1,3 @@
+case,parent_specimen,beam_type,joint_location,column_depth_mm,beam_depth_mm,column_width_mm,beam_width_mm
+A1000,SRC-11-W,SRC,interior,1000.0,600.0,600.0,400.0
+B1000,SRC-1-W,SRC,interior,1000.0,1000.0,1000.0,666.6666666666667

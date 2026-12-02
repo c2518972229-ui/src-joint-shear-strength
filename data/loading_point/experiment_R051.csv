@@ -1,0 +1,8 @@
+u_mm,P_kN,kind,source_direction,direction_representation,original_signed_u_mm,original_signed_P_kN,allowance_u_mm,allowance_P_kN,allowance_scope,source_ref,use_for_curve_RMSE
+5.22,41.1,TABLE_CRACK,P-,absolute magnitude,-5.22,-41.1,,,printed table value; experimental measurement uncertainty not reported here,Huang2009 PDF45/printed36 Table2.4 HSRC-A1 P-,True
+17.2,100.0,TABLE_YIELD,P-,absolute magnitude,-17.2,-100.0,,,printed table value; experimental measurement uncertainty not reported here,Huang2009 PDF45/printed36 Table2.4 HSRC-A1 P-,True
+26.61,121.3,TABLE_PEAK,P-,absolute magnitude,-26.61,-121.3,,,printed table value; experimental measurement uncertainty not reported here,Huang2009 PDF45/printed36 Table2.4 HSRC-A1 P-,True
+34.0,118.66666666666667,GRAPH_POSTPEAK,P-,absolute magnitude,-34.0,-118.66666666666667,1.0,2.0,published graph-reading allowance; not experimental confidence interval,Huang2009 PDF71/printed62 Fig3.5(a) negative skeleton,True
+43.0,110.33333333333333,GRAPH_POSTPEAK,P-,absolute magnitude,-43.0,-110.33333333333333,1.0,2.0,published graph-reading allowance; not experimental confidence interval,Huang2009 PDF71/printed62 Fig3.5(a) negative skeleton,True
+53.0,97.0,GRAPH_POSTPEAK,P-,absolute magnitude,-53.0,-97.0,1.0,2.0,published graph-reading allowance; not experimental confidence interval,Huang2009 PDF71/printed62 Fig3.5(a) negative skeleton,True
+7.040869656109573,48.52,GRAPH_K04,P-,absolute magnitude,-7.040869656109573,-48.52,0.7525870178739419,1.3333333333333333,published graph-reading allowance; not experimental confidence interval,Huang2009 PDF71/printed62 Fig3.5(a) negative skeleton,False

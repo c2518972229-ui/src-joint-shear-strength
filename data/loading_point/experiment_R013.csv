@@ -1,0 +1,6 @@
+u_mm,P_kN,kind,source_direction,direction_representation,original_signed_u_mm,original_signed_P_kN,allowance_u_mm,allowance_P_kN,allowance_scope,source_ref,use_for_curve_RMSE
+7.45,70.0,TABLE_CRACK,positive,positive signed value,7.45,70.0,,,printed table value; experimental measurement uncertainty not reported here,Bao2014 PDF37/printed29 Table2.4 J-1 positive,True
+11.98,93.3,TABLE_EQUIVALENT_YIELD,positive,positive signed value,11.98,93.3,,,printed table value; experimental measurement uncertainty not reported here,Bao2014 PDF37/printed29 Table2.4 J-1 positive,True
+25.97,117.91,TABLE_PEAK,positive,positive signed value,25.97,117.91,,,printed table value; experimental measurement uncertainty not reported here,Bao2014 PDF37/printed29 Table2.4 J-1 positive,True
+58.46,100.22,TABLE_85PCT_PEAK_DAMAGE,positive,positive signed value,58.46,100.22,,,printed table value; experimental measurement uncertainty not reported here,Bao2014 PDF37/printed29 Table2.4 J-1 positive,True
+4.708326135924822,47.164,GRAPH_K04,positive,positive signed value,4.708326135924822,47.164,0.23340627279358134,0.49198330770920323,published graph-reading allowance; not experimental confidence interval,"Bao2014 PDF51/printed43 Fig3.4(a), black TEST only",False

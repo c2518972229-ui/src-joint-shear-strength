@@ -1,0 +1,5 @@
+﻿record,specimen,response_reference,source,pdf_page,source_table,source_fold,reference_kN,jgj_author_reported_kN,cn_baseline_kN,cn_with_residuals_kN
+REAL-R060,SRC1,Study-reported joint shear at peak actuator load,Chu2021.pdf,11,5,outer2,328.79,362.37,412.169905123492,673.6483701570611
+REAL-R061,SRC2,Study-reported joint shear at peak actuator load,Chu2021.pdf,11,5,outer2,342.6,362.37,412.169905123492,689.1009474284492
+REAL-R062,SRC3,Study-reported joint shear at peak actuator load,Chu2021.pdf,11,5,outer2,347.57,362.37,412.169905123492,686.3320128291869
+REAL-R063,SRC4,Study-reported joint shear at peak actuator load,Chu2021.pdf,11,5,outer2,349.29,362.37,412.169905123492,689.1009474284492

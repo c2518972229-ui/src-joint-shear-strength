@@ -1,0 +1,13 @@
+{
+  "n_real": 109,
+  "n_train": 180,
+  "n_validation": 78,
+  "n_scale": 36,
+  "n_scale_eligible": 36,
+  "n_beyond": 18,
+  "train_size_limits": {
+    "hb": 576.1845,
+    "hc": 500.0
+  },
+  "scale_n6": 32
+}

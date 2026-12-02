@@ -1,0 +1,6 @@
+u_mm,P_kN,kind,source,locator,allowed_reading_u_mm,allowed_reading_P_kN,evidence_range_mm,note
+0,0,ORIGIN_CONVENTION,EG024_HuangQunxian_2010.pdf,PDF5 Table3,,,0..70.4,表格特征点不构造连续试验线
+7,60,REPORTED_TABLE_CHARACTERISTIC,EG024_HuangQunxian_2010.pdf,PDF5 Table3,,,0..70.4,表格特征点不构造连续试验线
+14.4,75.1,REPORTED_TABLE_CHARACTERISTIC,EG024_HuangQunxian_2010.pdf,PDF5 Table3,,,0..70.4,表格特征点不构造连续试验线
+33.8,100.7,REPORTED_TABLE_CHARACTERISTIC,EG024_HuangQunxian_2010.pdf,PDF5 Table3,,,0..70.4,表格特征点不构造连续试验线
+70.4,85.6,REPORTED_TABLE_CHARACTERISTIC,EG024_HuangQunxian_2010.pdf,PDF5 Table3,,,0..70.4,表格特征点不构造连续试验线
